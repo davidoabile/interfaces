@@ -47,11 +47,11 @@ for e in m['entries']:
     if raw.count('@font-face')!=2:errors.append([e['svg'],'fonts'])
     for a in r.iter(ns+'a'):
         href=a.attrib.get('href','')
-        if href and not (p.parent/href.split('#')[0]).exists():errors.append([e['svg'],'missing link',href])
-        if href and href.endswith('.svg') and not a.attrib.get('data-theme-switch') and e['theme']=='dark' and '/dark/' not in str((p.parent/href).resolve()):errors.append([e['svg'],'cross-theme link',href])
+        if href and not href.startswith('#') and not (p.parent/href.split('#')[0]).exists():errors.append([e['svg'],'missing link',href])
+        if href and not href.startswith('#') and href.endswith('.svg') and not a.attrib.get('data-theme-switch') and e['theme']=='dark' and '/dark/' not in str((p.parent/href).resolve()):errors.append([e['svg'],'cross-theme link',href])
     for s,x,y,w,z in walk(r):
         if e['screen']!='aos-49' and (x < -2 or x+w>e['width']+2 or y-z < -2 or y>e['canvasHeight']+2):errors.append([e['svg'],'text outside canvas',s,round(x,1),round(x+w,1),round(y,1)])
-    if not e['screen'].startswith(('setup','auth')) and e.get('composition') not in ('settings-window','persona-management','own-ai-window','flow-management'):
+    if not e['screen'].startswith(('setup','auth')) and e.get('composition') not in ('settings-window','persona-management','own-ai-window','flow-management','usage-window','recurring-task-window','task-workspace'):
         if 'Talk to Sigmar' not in raw or 'Add attachment' not in raw:errors.append([e['svg'],'composer'])
     if e.get('consentRequired',False) and 'aria-disabled="true"' not in raw:errors.append([e['svg'],'consent gate'])
     if e['screen']=='auth-02' and len(r.findall('.//*[@data-code-slot]'))!=6:errors.append([e['svg'],'OTP count'])

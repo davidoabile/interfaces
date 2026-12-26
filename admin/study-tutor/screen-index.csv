@@ -1,0 +1,751 @@
+screen_id,screen,workflow,role,fixture_scope,section,back_route,macos_light_file
+overview,Tutor,01 · Student overview,student,school,Overview,,mockups/macos/light/overview.svg
+courses,Courses,02 · Course directory,student,school,Courses,,mockups/macos/light/courses.svg
+course-search,Courses,02 · Course directory,student,school,Courses,courses,mockups/macos/light/course-search.svg
+course-empty,Courses,02 · Course directory,student,school,Courses,courses,mockups/macos/light/course-empty.svg
+practice,Practice,05 · Practice and exams,student,school,Practice,,mockups/macos/light/practice.svg
+readiness,Readiness,06 · Readiness and evidence,student,school,Readiness,,mockups/macos/light/readiness.svg
+guilds,Study Guilds,07 · Study Guilds,student,school,Study Guilds,,mockups/macos/light/guilds.svg
+record,Study record,08 · Study record and Career DNA,student,school,Study record,,mockups/macos/light/record.svg
+overview-university,Tutor,01 · Student overview,student,university,Overview,,mockups/macos/light/overview-university.svg
+courses-university,Courses,02 · Course directory,student,university,Courses,,mockups/macos/light/courses-university.svg
+course-search-university,Courses,02 · Course directory,student,university,Courses,courses-university,mockups/macos/light/course-search-university.svg
+course-empty-university,Courses,02 · Course directory,student,university,Courses,courses-university,mockups/macos/light/course-empty-university.svg
+practice-university,Practice,05 · Practice and exams,student,university,Practice,,mockups/macos/light/practice-university.svg
+readiness-university,Readiness,06 · Readiness and evidence,student,university,Readiness,,mockups/macos/light/readiness-university.svg
+guilds-university,Study Guilds,07 · Study Guilds,student,university,Study Guilds,,mockups/macos/light/guilds-university.svg
+record-university,Study record,08 · Study record and Career DNA,student,university,Study record,,mockups/macos/light/record-university.svg
+overview-personal,Tutor,01 · Student overview,student,personal,Overview,,mockups/macos/light/overview-personal.svg
+courses-personal,Courses,02 · Course directory,student,personal,Courses,,mockups/macos/light/courses-personal.svg
+course-search-personal,Courses,02 · Course directory,student,personal,Courses,courses-personal,mockups/macos/light/course-search-personal.svg
+course-empty-personal,Courses,02 · Course directory,student,personal,Courses,courses-personal,mockups/macos/light/course-empty-personal.svg
+practice-personal,Practice,05 · Practice and exams,student,personal,Practice,,mockups/macos/light/practice-personal.svg
+readiness-personal,Readiness,06 · Readiness and evidence,student,personal,Readiness,,mockups/macos/light/readiness-personal.svg
+guilds-personal,Study Guilds,07 · Study Guilds,student,personal,Study Guilds,,mockups/macos/light/guilds-personal.svg
+record-personal,Study record,08 · Study record and Career DNA,student,personal,Study record,,mockups/macos/light/record-personal.svg
+add-course,Add course,03 · Enrolment and course setup,student,school,Courses,courses,mockups/macos/light/add-course.svg
+find-courses,Find courses,03 · Enrolment and course setup,student,school,Courses,add-course,mockups/macos/light/find-courses.svg
+find-results,Find courses,03 · Enrolment and course setup,student,school,Courses,find-courses,mockups/macos/light/find-results.svg
+join-code,Join a course,03 · Enrolment and course setup,student,school,Courses,add-course,mockups/macos/light/join-code.svg
+join-invalid,Invitation not recognised,03 · Enrolment and course setup,student,school,Courses,join-code,mockups/macos/light/join-invalid.svg
+join-review,Review course invitation,03 · Enrolment and course setup,student,school,Courses,join-code,mockups/macos/light/join-review.svg
+age-check,Confirm student eligibility,09 · Eligibility and guardian approval,student,school,Courses,join-review,mockups/macos/light/age-check.svg
+age-ineligible,Tutor is not available yet,09 · Eligibility and guardian approval,student,school,Courses,,mockups/macos/light/age-ineligible.svg
+guardian-request,Request guardian approval,09 · Eligibility and guardian approval,student,school,Courses,age-check,mockups/macos/light/guardian-request.svg
+guardian-pending,Waiting for guardian approval,09 · Eligibility and guardian approval,student,school,Courses,,mockups/macos/light/guardian-pending.svg
+guardian-cancel,Cancel approval request,09 · Eligibility and guardian approval,student,school,Courses,guardian-pending,mockups/macos/light/guardian-cancel.svg
+guardian-cancelled,Approval request cancelled,09 · Eligibility and guardian approval,student,school,Courses,,mockups/macos/light/guardian-cancelled.svg
+guardian-review,Review Tutor access,09 · Eligibility and guardian approval,guardian,school,Courses,,mockups/macos/light/guardian-review.svg
+guardian-approved,Guardian approval confirmed,09 · Eligibility and guardian approval,student,school,Courses,,mockups/macos/light/guardian-approved.svg
+guardian-declined,Guardian approval declined,09 · Eligibility and guardian approval,student,school,Courses,,mockups/macos/light/guardian-declined.svg
+join-confirm,Confirm course enrolment,03 · Enrolment and course setup,student,school,Courses,join-review,mockups/macos/light/join-confirm.svg
+join-success,Course joined,03 · Enrolment and course setup,student,school,Courses,,mockups/macos/light/join-success.svg
+add-details,Create a personal course,03 · Enrolment and course setup,student,school,Courses,add-course,mockups/macos/light/add-details.svg
+add-material,Add study materials,03 · Enrolment and course setup,student,school,Courses,add-details,mockups/macos/light/add-material.svg
+add-file-picker,Choose study materials,04 · Study materials,student,school,Courses,add-material,mockups/macos/light/add-file-picker.svg
+add-upload,Review imported files,04 · Study materials,student,school,Courses,add-material,mockups/macos/light/add-upload.svg
+add-upload-error,One file could not be imported,04 · Study materials,student,school,Courses,add-material,mockups/macos/light/add-upload-error.svg
+add-topics,Review course topics,03 · Enrolment and course setup,student,school,Courses,add-material,mockups/macos/light/add-topics.svg
+add-success,Personal course created,03 · Enrolment and course setup,student,personal,Courses,,mockups/macos/light/add-success.svg
+bio-course,Biology,02 · Course directory,student,school,Courses,courses,mockups/macos/light/bio-course.svg
+bio-moderator,Course moderator,02 · Course directory,student,school,Courses,bio-course,mockups/macos/light/bio-moderator.svg
+bio-contact-email,Email course moderator,02 · Course directory,student,school,Courses,bio-moderator,mockups/macos/light/bio-contact-email.svg
+bio-contact-email-handoff,Contact handoff,02 · Course directory,student,school,Courses,,mockups/macos/light/bio-contact-email-handoff.svg
+bio-contact-phone,Phone course moderator,02 · Course directory,student,school,Courses,bio-moderator,mockups/macos/light/bio-contact-phone.svg
+bio-contact-phone-handoff,Contact handoff,02 · Course directory,student,school,Courses,,mockups/macos/light/bio-contact-phone-handoff.svg
+bio-materials,Course materials,04 · Study materials,student,school,Courses,bio-course,mockups/macos/light/bio-materials.svg
+bio-source,Cell division study guide.pdf,04 · Study materials,student,school,Courses,bio-materials,mockups/macos/light/bio-source.svg
+bio-paper,Biology practice paper.pdf,04 · Study materials,student,school,Courses,bio-materials,mockups/macos/light/bio-paper.svg
+bio-material-add,Add personal material,04 · Study materials,student,school,Courses,bio-materials,mockups/macos/light/bio-material-add.svg
+bio-material-picker,Choose a file,04 · Study materials,student,school,Courses,bio-material-add,mockups/macos/light/bio-material-picker.svg
+bio-material-review,Review imported material,04 · Study materials,student,school,Courses,bio-material-add,mockups/macos/light/bio-material-review.svg
+bio-material-error,Material could not be imported,04 · Study materials,student,school,Courses,bio-materials,mockups/macos/light/bio-material-error.svg
+bio-material-success,Material added,04 · Study materials,student,school,Courses,,mockups/macos/light/bio-material-success.svg
+bio-readiness-detail,Course readiness,06 · Readiness and evidence,student,school,Readiness,readiness,mockups/macos/light/bio-readiness-detail.svg
+bio-topic-0,Cell division,06 · Readiness and evidence,student,school,Readiness,bio-readiness-detail,mockups/macos/light/bio-topic-0.svg
+bio-topic-practice-0,Practise Cell division,05 · Practice and exams,student,school,Practice,bio-topic-0,mockups/macos/light/bio-topic-practice-0.svg
+bio-topic-tutor-0,Tutor · Cell division,05 · Practice and exams,student,school,Courses,bio-topic-0,mockups/macos/light/bio-topic-tutor-0.svg
+bio-topic-1,Genetics,06 · Readiness and evidence,student,school,Readiness,bio-readiness-detail,mockups/macos/light/bio-topic-1.svg
+bio-topic-practice-1,Practise Genetics,05 · Practice and exams,student,school,Practice,bio-topic-1,mockups/macos/light/bio-topic-practice-1.svg
+bio-topic-tutor-1,Tutor · Genetics,05 · Practice and exams,student,school,Courses,bio-topic-1,mockups/macos/light/bio-topic-tutor-1.svg
+bio-topic-2,Ecology,06 · Readiness and evidence,student,school,Readiness,bio-readiness-detail,mockups/macos/light/bio-topic-2.svg
+bio-topic-practice-2,Practise Ecology,05 · Practice and exams,student,school,Practice,bio-topic-2,mockups/macos/light/bio-topic-practice-2.svg
+bio-topic-tutor-2,Tutor · Ecology,05 · Practice and exams,student,school,Courses,bio-topic-2,mockups/macos/light/bio-topic-tutor-2.svg
+bio-topic-3,Evolution,06 · Readiness and evidence,student,school,Readiness,bio-readiness-detail,mockups/macos/light/bio-topic-3.svg
+bio-topic-practice-3,Practise Evolution,05 · Practice and exams,student,school,Practice,bio-topic-3,mockups/macos/light/bio-topic-practice-3.svg
+bio-topic-tutor-3,Tutor · Evolution,05 · Practice and exams,student,school,Courses,bio-topic-3,mockups/macos/light/bio-topic-tutor-3.svg
+bio-exam-plan,Exam plan,05 · Practice and exams,student,school,Practice,bio-course,mockups/macos/light/bio-exam-plan.svg
+bio-exam-date,Edit exam date,05 · Practice and exams,student,school,Practice,bio-exam-plan,mockups/macos/light/bio-exam-date.svg
+bio-exam-date-saved,Exam date saved,05 · Practice and exams,student,school,Practice,,mockups/macos/light/bio-exam-date-saved.svg
+bio-practice-setup,Set up practice,05 · Practice and exams,student,school,Practice,bio-course,mockups/macos/light/bio-practice-setup.svg
+bio-practice-guided,Guided practice,05 · Practice and exams,student,school,Practice,bio-practice-setup,mockups/macos/light/bio-practice-guided.svg
+bio-practice-independent,Independent practice,05 · Practice and exams,student,school,Practice,bio-practice-setup,mockups/macos/light/bio-practice-independent.svg
+bio-question,Practice session,05 · Practice and exams,student,school,Practice,bio-practice-setup,mockups/macos/light/bio-question.svg
+bio-question-independent,Independent practice,05 · Practice and exams,student,school,Practice,bio-practice-setup,mockups/macos/light/bio-question-independent.svg
+bio-working,Attach handwritten working,05 · Practice and exams,student,school,Practice,bio-question,mockups/macos/light/bio-working.svg
+bio-working-preview,Review handwritten working,05 · Practice and exams,student,school,Practice,bio-working,mockups/macos/light/bio-working-preview.svg
+bio-hint,A hint to get started,05 · Practice and exams,student,school,Practice,bio-question,mockups/macos/light/bio-hint.svg
+bio-feedback,Review your working,05 · Practice and exams,student,school,Practice,bio-question,mockups/macos/light/bio-feedback.svg
+bio-feedback-independent,Review your working,05 · Practice and exams,student,school,Practice,bio-question,mockups/macos/light/bio-feedback-independent.svg
+bio-retry,Try again,05 · Practice and exams,student,school,Practice,bio-feedback,mockups/macos/light/bio-retry.svg
+bio-correct,Working checked,05 · Practice and exams,student,school,Practice,,mockups/macos/light/bio-correct.svg
+bio-next-question,Continue practice,05 · Practice and exams,student,school,Practice,bio-correct,mockups/macos/light/bio-next-question.svg
+bio-next-feedback,Practice feedback,05 · Practice and exams,student,school,Practice,,mockups/macos/light/bio-next-feedback.svg
+bio-practice-exit,Leave practice session?,05 · Practice and exams,student,school,Practice,bio-question,mockups/macos/light/bio-practice-exit.svg
+bio-complete,Study session summary,05 · Practice and exams,student,school,Practice,,mockups/macos/light/bio-complete.svg
+bio-history,Practice history,08 · Study record and Career DNA,student,school,Study record,record,mockups/macos/light/bio-history.svg
+bio-evidence-independent,Attempt evidence,08 · Study record and Career DNA,student,school,Study record,bio-history,mockups/macos/light/bio-evidence-independent.svg
+bio-evidence-assisted,Attempt evidence,08 · Study record and Career DNA,student,school,Study record,bio-history,mockups/macos/light/bio-evidence-assisted.svg
+bio-exam-setup,Set up exam simulation,05 · Practice and exams,student,school,Practice,bio-exam-plan,mockups/macos/light/bio-exam-setup.svg
+bio-exam-question,Timed practice exam,05 · Practice and exams,student,school,Practice,,mockups/macos/light/bio-exam-question.svg
+bio-exam-flagged,Timed practice exam,05 · Practice and exams,student,school,Practice,,mockups/macos/light/bio-exam-flagged.svg
+bio-exam-next,Timed practice exam,05 · Practice and exams,student,school,Practice,,mockups/macos/light/bio-exam-next.svg
+bio-exam-review,Review exam answers,05 · Practice and exams,student,school,Practice,,mockups/macos/light/bio-exam-review.svg
+bio-exam-submit,Submit practice exam?,05 · Practice and exams,student,school,Practice,bio-exam-review,mockups/macos/light/bio-exam-submit.svg
+bio-exam-marking,Reviewing your exam,05 · Practice and exams,student,school,Practice,,mockups/macos/light/bio-exam-marking.svg
+bio-exam-results,Practice exam results,05 · Practice and exams,student,school,Practice,,mockups/macos/light/bio-exam-results.svg
+bio-exam-answer,Review marked answer,05 · Practice and exams,student,school,Practice,bio-exam-results,mockups/macos/light/bio-exam-answer.svg
+bio-exam-exit,Leave timed practice?,05 · Practice and exams,student,school,Practice,bio-exam-question,mockups/macos/light/bio-exam-exit.svg
+bio-exam-resume,Timed exam in progress,05 · Practice and exams,student,school,Practice,,mockups/macos/light/bio-exam-resume.svg
+bio-exam-timeout,Time is up,05 · Practice and exams,student,school,Practice,,mockups/macos/light/bio-exam-timeout.svg
+bio-tutor,Tutor conversation,05 · Practice and exams,student,school,Courses,bio-course,mockups/macos/light/bio-tutor.svg
+bio-tutor-hint,Tutor conversation,05 · Practice and exams,student,school,Courses,bio-tutor,mockups/macos/light/bio-tutor-hint.svg
+bio-tutor-sent,Tutor conversation,05 · Practice and exams,student,school,Courses,bio-tutor,mockups/macos/light/bio-tutor-sent.svg
+bio-tutor-assessment,Tutor conversation,05 · Practice and exams,student,school,Courses,bio-tutor,mockups/macos/light/bio-tutor-assessment.svg
+bio-tutor-attach,Attach to tutor conversation,05 · Practice and exams,student,school,Courses,bio-tutor,mockups/macos/light/bio-tutor-attach.svg
+bio-tutor-attach-review,Review tutor attachment,05 · Practice and exams,student,school,Courses,bio-tutor-attach,mockups/macos/light/bio-tutor-attach-review.svg
+bio-tutor-voice,Talk to Sigmar,05 · Practice and exams,student,school,Courses,bio-tutor,mockups/macos/light/bio-tutor-voice.svg
+bio-tutor-transcript,Review voice transcript,05 · Practice and exams,student,school,Courses,bio-tutor,mockups/macos/light/bio-tutor-transcript.svg
+bio-tutor-unavailable,Tutor is temporarily unavailable,05 · Practice and exams,student,school,Courses,bio-tutor,mockups/macos/light/bio-tutor-unavailable.svg
+bio-guild,Year 12 Biology,07 · Study Guilds,student,school,Study Guilds,guilds,mockups/macos/light/bio-guild.svg
+bio-guild-submit,Submit a study resource,07 · Study Guilds,student,school,Study Guilds,bio-guild,mockups/macos/light/bio-guild-submit.svg
+bio-guild-submit-review,Review shared resource,07 · Study Guilds,student,school,Study Guilds,bio-guild-submit,mockups/macos/light/bio-guild-submit-review.svg
+bio-guild-pending,Resource submitted,07 · Study Guilds,student,school,Study Guilds,,mockups/macos/light/bio-guild-pending.svg
+bio-guild-withdraw,Withdraw resource submission?,07 · Study Guilds,student,school,Study Guilds,bio-guild-pending,mockups/macos/light/bio-guild-withdraw.svg
+bio-guild-withdrawn,Resource withdrawn,07 · Study Guilds,student,school,Study Guilds,,mockups/macos/light/bio-guild-withdrawn.svg
+bio-guild-declined,Resource not approved,07 · Study Guilds,student,school,Study Guilds,,mockups/macos/light/bio-guild-declined.svg
+bio-guild-sharing,Guild sharing rules,07 · Study Guilds,student,school,Study Guilds,bio-guild,mockups/macos/light/bio-guild-sharing.svg
+bio-guild-membership,Course Guild membership,07 · Study Guilds,student,school,Study Guilds,bio-guild,mockups/macos/light/bio-guild-membership.svg
+maths-course,Mathematical Methods,02 · Course directory,student,school,Courses,courses,mockups/macos/light/maths-course.svg
+maths-moderator,Course moderator,02 · Course directory,student,school,Courses,maths-course,mockups/macos/light/maths-moderator.svg
+maths-contact-email,Email course moderator,02 · Course directory,student,school,Courses,maths-moderator,mockups/macos/light/maths-contact-email.svg
+maths-contact-email-handoff,Contact handoff,02 · Course directory,student,school,Courses,,mockups/macos/light/maths-contact-email-handoff.svg
+maths-materials,Course materials,04 · Study materials,student,school,Courses,maths-course,mockups/macos/light/maths-materials.svg
+maths-source,Probability revision notes.pdf,04 · Study materials,student,school,Courses,maths-materials,mockups/macos/light/maths-source.svg
+maths-paper,Methods practice paper.pdf,04 · Study materials,student,school,Courses,maths-materials,mockups/macos/light/maths-paper.svg
+maths-material-add,Add personal material,04 · Study materials,student,school,Courses,maths-materials,mockups/macos/light/maths-material-add.svg
+maths-material-picker,Choose a file,04 · Study materials,student,school,Courses,maths-material-add,mockups/macos/light/maths-material-picker.svg
+maths-material-review,Review imported material,04 · Study materials,student,school,Courses,maths-material-add,mockups/macos/light/maths-material-review.svg
+maths-material-error,Material could not be imported,04 · Study materials,student,school,Courses,maths-materials,mockups/macos/light/maths-material-error.svg
+maths-material-success,Material added,04 · Study materials,student,school,Courses,,mockups/macos/light/maths-material-success.svg
+maths-readiness-detail,Course readiness,06 · Readiness and evidence,student,school,Readiness,readiness,mockups/macos/light/maths-readiness-detail.svg
+maths-topic-0,Probability,06 · Readiness and evidence,student,school,Readiness,maths-readiness-detail,mockups/macos/light/maths-topic-0.svg
+maths-topic-practice-0,Practise Probability,05 · Practice and exams,student,school,Practice,maths-topic-0,mockups/macos/light/maths-topic-practice-0.svg
+maths-topic-tutor-0,Tutor · Probability,05 · Practice and exams,student,school,Courses,maths-topic-0,mockups/macos/light/maths-topic-tutor-0.svg
+maths-topic-1,Functions,06 · Readiness and evidence,student,school,Readiness,maths-readiness-detail,mockups/macos/light/maths-topic-1.svg
+maths-topic-practice-1,Practise Functions,05 · Practice and exams,student,school,Practice,maths-topic-1,mockups/macos/light/maths-topic-practice-1.svg
+maths-topic-tutor-1,Tutor · Functions,05 · Practice and exams,student,school,Courses,maths-topic-1,mockups/macos/light/maths-topic-tutor-1.svg
+maths-topic-2,Calculus,06 · Readiness and evidence,student,school,Readiness,maths-readiness-detail,mockups/macos/light/maths-topic-2.svg
+maths-topic-practice-2,Practise Calculus,05 · Practice and exams,student,school,Practice,maths-topic-2,mockups/macos/light/maths-topic-practice-2.svg
+maths-topic-tutor-2,Tutor · Calculus,05 · Practice and exams,student,school,Courses,maths-topic-2,mockups/macos/light/maths-topic-tutor-2.svg
+maths-exam-plan,Exam plan,05 · Practice and exams,student,school,Practice,maths-course,mockups/macos/light/maths-exam-plan.svg
+maths-exam-date,Edit exam date,05 · Practice and exams,student,school,Practice,maths-exam-plan,mockups/macos/light/maths-exam-date.svg
+maths-exam-date-saved,Exam date saved,05 · Practice and exams,student,school,Practice,,mockups/macos/light/maths-exam-date-saved.svg
+maths-practice-setup,Set up practice,05 · Practice and exams,student,school,Practice,maths-course,mockups/macos/light/maths-practice-setup.svg
+maths-practice-guided,Guided practice,05 · Practice and exams,student,school,Practice,maths-practice-setup,mockups/macos/light/maths-practice-guided.svg
+maths-practice-independent,Independent practice,05 · Practice and exams,student,school,Practice,maths-practice-setup,mockups/macos/light/maths-practice-independent.svg
+maths-question,Practice session,05 · Practice and exams,student,school,Practice,maths-practice-setup,mockups/macos/light/maths-question.svg
+maths-question-independent,Independent practice,05 · Practice and exams,student,school,Practice,maths-practice-setup,mockups/macos/light/maths-question-independent.svg
+maths-working,Attach handwritten working,05 · Practice and exams,student,school,Practice,maths-question,mockups/macos/light/maths-working.svg
+maths-working-preview,Review handwritten working,05 · Practice and exams,student,school,Practice,maths-working,mockups/macos/light/maths-working-preview.svg
+maths-hint,A hint to get started,05 · Practice and exams,student,school,Practice,maths-question,mockups/macos/light/maths-hint.svg
+maths-feedback,Review your working,05 · Practice and exams,student,school,Practice,maths-question,mockups/macos/light/maths-feedback.svg
+maths-feedback-independent,Review your working,05 · Practice and exams,student,school,Practice,maths-question,mockups/macos/light/maths-feedback-independent.svg
+maths-retry,Try again,05 · Practice and exams,student,school,Practice,maths-feedback,mockups/macos/light/maths-retry.svg
+maths-correct,Working checked,05 · Practice and exams,student,school,Practice,,mockups/macos/light/maths-correct.svg
+maths-next-question,Continue practice,05 · Practice and exams,student,school,Practice,maths-correct,mockups/macos/light/maths-next-question.svg
+maths-next-feedback,Practice feedback,05 · Practice and exams,student,school,Practice,,mockups/macos/light/maths-next-feedback.svg
+maths-practice-exit,Leave practice session?,05 · Practice and exams,student,school,Practice,maths-question,mockups/macos/light/maths-practice-exit.svg
+maths-complete,Study session summary,05 · Practice and exams,student,school,Practice,,mockups/macos/light/maths-complete.svg
+maths-history,Practice history,08 · Study record and Career DNA,student,school,Study record,record,mockups/macos/light/maths-history.svg
+maths-evidence-independent,Attempt evidence,08 · Study record and Career DNA,student,school,Study record,maths-history,mockups/macos/light/maths-evidence-independent.svg
+maths-evidence-assisted,Attempt evidence,08 · Study record and Career DNA,student,school,Study record,maths-history,mockups/macos/light/maths-evidence-assisted.svg
+maths-exam-setup,Set up exam simulation,05 · Practice and exams,student,school,Practice,maths-exam-plan,mockups/macos/light/maths-exam-setup.svg
+maths-exam-question,Timed practice exam,05 · Practice and exams,student,school,Practice,,mockups/macos/light/maths-exam-question.svg
+maths-exam-flagged,Timed practice exam,05 · Practice and exams,student,school,Practice,,mockups/macos/light/maths-exam-flagged.svg
+maths-exam-next,Timed practice exam,05 · Practice and exams,student,school,Practice,,mockups/macos/light/maths-exam-next.svg
+maths-exam-review,Review exam answers,05 · Practice and exams,student,school,Practice,,mockups/macos/light/maths-exam-review.svg
+maths-exam-submit,Submit practice exam?,05 · Practice and exams,student,school,Practice,maths-exam-review,mockups/macos/light/maths-exam-submit.svg
+maths-exam-marking,Reviewing your exam,05 · Practice and exams,student,school,Practice,,mockups/macos/light/maths-exam-marking.svg
+maths-exam-results,Practice exam results,05 · Practice and exams,student,school,Practice,,mockups/macos/light/maths-exam-results.svg
+maths-exam-answer,Review marked answer,05 · Practice and exams,student,school,Practice,maths-exam-results,mockups/macos/light/maths-exam-answer.svg
+maths-exam-exit,Leave timed practice?,05 · Practice and exams,student,school,Practice,maths-exam-question,mockups/macos/light/maths-exam-exit.svg
+maths-exam-resume,Timed exam in progress,05 · Practice and exams,student,school,Practice,,mockups/macos/light/maths-exam-resume.svg
+maths-exam-timeout,Time is up,05 · Practice and exams,student,school,Practice,,mockups/macos/light/maths-exam-timeout.svg
+maths-tutor,Tutor conversation,05 · Practice and exams,student,school,Courses,maths-course,mockups/macos/light/maths-tutor.svg
+maths-tutor-hint,Tutor conversation,05 · Practice and exams,student,school,Courses,maths-tutor,mockups/macos/light/maths-tutor-hint.svg
+maths-tutor-sent,Tutor conversation,05 · Practice and exams,student,school,Courses,maths-tutor,mockups/macos/light/maths-tutor-sent.svg
+maths-tutor-assessment,Tutor conversation,05 · Practice and exams,student,school,Courses,maths-tutor,mockups/macos/light/maths-tutor-assessment.svg
+maths-tutor-attach,Attach to tutor conversation,05 · Practice and exams,student,school,Courses,maths-tutor,mockups/macos/light/maths-tutor-attach.svg
+maths-tutor-attach-review,Review tutor attachment,05 · Practice and exams,student,school,Courses,maths-tutor-attach,mockups/macos/light/maths-tutor-attach-review.svg
+maths-tutor-voice,Talk to Sigmar,05 · Practice and exams,student,school,Courses,maths-tutor,mockups/macos/light/maths-tutor-voice.svg
+maths-tutor-transcript,Review voice transcript,05 · Practice and exams,student,school,Courses,maths-tutor,mockups/macos/light/maths-tutor-transcript.svg
+maths-tutor-unavailable,Tutor is temporarily unavailable,05 · Practice and exams,student,school,Courses,maths-tutor,mockups/macos/light/maths-tutor-unavailable.svg
+maths-guild,Year 12 Mathematical Methods,07 · Study Guilds,student,school,Study Guilds,guilds,mockups/macos/light/maths-guild.svg
+maths-guild-submit,Submit a study resource,07 · Study Guilds,student,school,Study Guilds,maths-guild,mockups/macos/light/maths-guild-submit.svg
+maths-guild-submit-review,Review shared resource,07 · Study Guilds,student,school,Study Guilds,maths-guild-submit,mockups/macos/light/maths-guild-submit-review.svg
+maths-guild-pending,Resource submitted,07 · Study Guilds,student,school,Study Guilds,,mockups/macos/light/maths-guild-pending.svg
+maths-guild-withdraw,Withdraw resource submission?,07 · Study Guilds,student,school,Study Guilds,maths-guild-pending,mockups/macos/light/maths-guild-withdraw.svg
+maths-guild-withdrawn,Resource withdrawn,07 · Study Guilds,student,school,Study Guilds,,mockups/macos/light/maths-guild-withdrawn.svg
+maths-guild-declined,Resource not approved,07 · Study Guilds,student,school,Study Guilds,,mockups/macos/light/maths-guild-declined.svg
+maths-guild-sharing,Guild sharing rules,07 · Study Guilds,student,school,Study Guilds,maths-guild,mockups/macos/light/maths-guild-sharing.svg
+maths-guild-membership,Course Guild membership,07 · Study Guilds,student,school,Study Guilds,maths-guild,mockups/macos/light/maths-guild-membership.svg
+eng-course,English,02 · Course directory,student,school,Courses,courses,mockups/macos/light/eng-course.svg
+eng-moderator,Course moderator,02 · Course directory,student,school,Courses,eng-course,mockups/macos/light/eng-moderator.svg
+eng-materials,Course materials,04 · Study materials,student,school,Courses,eng-course,mockups/macos/light/eng-materials.svg
+eng-source,Text analysis guide.pdf,04 · Study materials,student,school,Courses,eng-materials,mockups/macos/light/eng-source.svg
+eng-paper,English practice prompts.pdf,04 · Study materials,student,school,Courses,eng-materials,mockups/macos/light/eng-paper.svg
+eng-material-add,Add personal material,04 · Study materials,student,school,Courses,eng-materials,mockups/macos/light/eng-material-add.svg
+eng-material-picker,Choose a file,04 · Study materials,student,school,Courses,eng-material-add,mockups/macos/light/eng-material-picker.svg
+eng-material-review,Review imported material,04 · Study materials,student,school,Courses,eng-material-add,mockups/macos/light/eng-material-review.svg
+eng-material-error,Material could not be imported,04 · Study materials,student,school,Courses,eng-materials,mockups/macos/light/eng-material-error.svg
+eng-material-success,Material added,04 · Study materials,student,school,Courses,,mockups/macos/light/eng-material-success.svg
+eng-readiness-detail,Course readiness,06 · Readiness and evidence,student,school,Readiness,readiness,mockups/macos/light/eng-readiness-detail.svg
+eng-topic-0,Text analysis,06 · Readiness and evidence,student,school,Readiness,eng-readiness-detail,mockups/macos/light/eng-topic-0.svg
+eng-topic-practice-0,Practise Text analysis,05 · Practice and exams,student,school,Practice,eng-topic-0,mockups/macos/light/eng-topic-practice-0.svg
+eng-topic-tutor-0,Tutor · Text analysis,05 · Practice and exams,student,school,Courses,eng-topic-0,mockups/macos/light/eng-topic-tutor-0.svg
+eng-topic-1,Argument analysis,06 · Readiness and evidence,student,school,Readiness,eng-readiness-detail,mockups/macos/light/eng-topic-1.svg
+eng-topic-practice-1,Practise Argument analysis,05 · Practice and exams,student,school,Practice,eng-topic-1,mockups/macos/light/eng-topic-practice-1.svg
+eng-topic-tutor-1,Tutor · Argument analysis,05 · Practice and exams,student,school,Courses,eng-topic-1,mockups/macos/light/eng-topic-tutor-1.svg
+eng-topic-2,Writing structure,06 · Readiness and evidence,student,school,Readiness,eng-readiness-detail,mockups/macos/light/eng-topic-2.svg
+eng-topic-practice-2,Practise Writing structure,05 · Practice and exams,student,school,Practice,eng-topic-2,mockups/macos/light/eng-topic-practice-2.svg
+eng-topic-tutor-2,Tutor · Writing structure,05 · Practice and exams,student,school,Courses,eng-topic-2,mockups/macos/light/eng-topic-tutor-2.svg
+eng-exam-plan,Exam plan,05 · Practice and exams,student,school,Practice,eng-course,mockups/macos/light/eng-exam-plan.svg
+eng-exam-date,Edit exam date,05 · Practice and exams,student,school,Practice,eng-exam-plan,mockups/macos/light/eng-exam-date.svg
+eng-exam-date-saved,Exam date saved,05 · Practice and exams,student,school,Practice,,mockups/macos/light/eng-exam-date-saved.svg
+eng-practice-setup,Set up practice,05 · Practice and exams,student,school,Practice,eng-course,mockups/macos/light/eng-practice-setup.svg
+eng-practice-guided,Guided practice,05 · Practice and exams,student,school,Practice,eng-practice-setup,mockups/macos/light/eng-practice-guided.svg
+eng-practice-independent,Independent practice,05 · Practice and exams,student,school,Practice,eng-practice-setup,mockups/macos/light/eng-practice-independent.svg
+eng-question,Practice session,05 · Practice and exams,student,school,Practice,eng-practice-setup,mockups/macos/light/eng-question.svg
+eng-question-independent,Independent practice,05 · Practice and exams,student,school,Practice,eng-practice-setup,mockups/macos/light/eng-question-independent.svg
+eng-working,Attach handwritten working,05 · Practice and exams,student,school,Practice,eng-question,mockups/macos/light/eng-working.svg
+eng-working-preview,Review handwritten working,05 · Practice and exams,student,school,Practice,eng-working,mockups/macos/light/eng-working-preview.svg
+eng-hint,A hint to get started,05 · Practice and exams,student,school,Practice,eng-question,mockups/macos/light/eng-hint.svg
+eng-feedback,Review your working,05 · Practice and exams,student,school,Practice,eng-question,mockups/macos/light/eng-feedback.svg
+eng-feedback-independent,Review your working,05 · Practice and exams,student,school,Practice,eng-question,mockups/macos/light/eng-feedback-independent.svg
+eng-retry,Try again,05 · Practice and exams,student,school,Practice,eng-feedback,mockups/macos/light/eng-retry.svg
+eng-correct,Working checked,05 · Practice and exams,student,school,Practice,,mockups/macos/light/eng-correct.svg
+eng-next-question,Continue practice,05 · Practice and exams,student,school,Practice,eng-correct,mockups/macos/light/eng-next-question.svg
+eng-next-feedback,Practice feedback,05 · Practice and exams,student,school,Practice,,mockups/macos/light/eng-next-feedback.svg
+eng-practice-exit,Leave practice session?,05 · Practice and exams,student,school,Practice,eng-question,mockups/macos/light/eng-practice-exit.svg
+eng-complete,Study session summary,05 · Practice and exams,student,school,Practice,,mockups/macos/light/eng-complete.svg
+eng-history,Practice history,08 · Study record and Career DNA,student,school,Study record,record,mockups/macos/light/eng-history.svg
+eng-evidence-independent,Attempt evidence,08 · Study record and Career DNA,student,school,Study record,eng-history,mockups/macos/light/eng-evidence-independent.svg
+eng-evidence-assisted,Attempt evidence,08 · Study record and Career DNA,student,school,Study record,eng-history,mockups/macos/light/eng-evidence-assisted.svg
+eng-exam-setup,Set up exam simulation,05 · Practice and exams,student,school,Practice,eng-exam-plan,mockups/macos/light/eng-exam-setup.svg
+eng-exam-question,Timed practice exam,05 · Practice and exams,student,school,Practice,,mockups/macos/light/eng-exam-question.svg
+eng-exam-flagged,Timed practice exam,05 · Practice and exams,student,school,Practice,,mockups/macos/light/eng-exam-flagged.svg
+eng-exam-next,Timed practice exam,05 · Practice and exams,student,school,Practice,,mockups/macos/light/eng-exam-next.svg
+eng-exam-review,Review exam answers,05 · Practice and exams,student,school,Practice,,mockups/macos/light/eng-exam-review.svg
+eng-exam-submit,Submit practice exam?,05 · Practice and exams,student,school,Practice,eng-exam-review,mockups/macos/light/eng-exam-submit.svg
+eng-exam-marking,Reviewing your exam,05 · Practice and exams,student,school,Practice,,mockups/macos/light/eng-exam-marking.svg
+eng-exam-results,Practice exam results,05 · Practice and exams,student,school,Practice,,mockups/macos/light/eng-exam-results.svg
+eng-exam-answer,Review marked answer,05 · Practice and exams,student,school,Practice,eng-exam-results,mockups/macos/light/eng-exam-answer.svg
+eng-exam-exit,Leave timed practice?,05 · Practice and exams,student,school,Practice,eng-exam-question,mockups/macos/light/eng-exam-exit.svg
+eng-exam-resume,Timed exam in progress,05 · Practice and exams,student,school,Practice,,mockups/macos/light/eng-exam-resume.svg
+eng-exam-timeout,Time is up,05 · Practice and exams,student,school,Practice,,mockups/macos/light/eng-exam-timeout.svg
+eng-tutor,Tutor conversation,05 · Practice and exams,student,school,Courses,eng-course,mockups/macos/light/eng-tutor.svg
+eng-tutor-hint,Tutor conversation,05 · Practice and exams,student,school,Courses,eng-tutor,mockups/macos/light/eng-tutor-hint.svg
+eng-tutor-sent,Tutor conversation,05 · Practice and exams,student,school,Courses,eng-tutor,mockups/macos/light/eng-tutor-sent.svg
+eng-tutor-assessment,Tutor conversation,05 · Practice and exams,student,school,Courses,eng-tutor,mockups/macos/light/eng-tutor-assessment.svg
+eng-tutor-attach,Attach to tutor conversation,05 · Practice and exams,student,school,Courses,eng-tutor,mockups/macos/light/eng-tutor-attach.svg
+eng-tutor-attach-review,Review tutor attachment,05 · Practice and exams,student,school,Courses,eng-tutor-attach,mockups/macos/light/eng-tutor-attach-review.svg
+eng-tutor-voice,Talk to Sigmar,05 · Practice and exams,student,school,Courses,eng-tutor,mockups/macos/light/eng-tutor-voice.svg
+eng-tutor-transcript,Review voice transcript,05 · Practice and exams,student,school,Courses,eng-tutor,mockups/macos/light/eng-tutor-transcript.svg
+eng-tutor-unavailable,Tutor is temporarily unavailable,05 · Practice and exams,student,school,Courses,eng-tutor,mockups/macos/light/eng-tutor-unavailable.svg
+eng-guild,Year 12 English,07 · Study Guilds,student,school,Study Guilds,guilds,mockups/macos/light/eng-guild.svg
+eng-guild-submit,Submit a study resource,07 · Study Guilds,student,school,Study Guilds,eng-guild,mockups/macos/light/eng-guild-submit.svg
+eng-guild-submit-review,Review shared resource,07 · Study Guilds,student,school,Study Guilds,eng-guild-submit,mockups/macos/light/eng-guild-submit-review.svg
+eng-guild-pending,Resource submitted,07 · Study Guilds,student,school,Study Guilds,,mockups/macos/light/eng-guild-pending.svg
+eng-guild-withdraw,Withdraw resource submission?,07 · Study Guilds,student,school,Study Guilds,eng-guild-pending,mockups/macos/light/eng-guild-withdraw.svg
+eng-guild-withdrawn,Resource withdrawn,07 · Study Guilds,student,school,Study Guilds,,mockups/macos/light/eng-guild-withdrawn.svg
+eng-guild-declined,Resource not approved,07 · Study Guilds,student,school,Study Guilds,,mockups/macos/light/eng-guild-declined.svg
+eng-guild-sharing,Guild sharing rules,07 · Study Guilds,student,school,Study Guilds,eng-guild,mockups/macos/light/eng-guild-sharing.svg
+eng-guild-membership,Course Guild membership,07 · Study Guilds,student,school,Study Guilds,eng-guild,mockups/macos/light/eng-guild-membership.svg
+cs-course,Introduction to Programming,02 · Course directory,student,university,Courses,courses-university,mockups/macos/light/cs-course.svg
+cs-moderator,Course moderator,02 · Course directory,student,university,Courses,cs-course,mockups/macos/light/cs-moderator.svg
+cs-contact-email,Email course moderator,02 · Course directory,student,university,Courses,cs-moderator,mockups/macos/light/cs-contact-email.svg
+cs-contact-email-handoff,Contact handoff,02 · Course directory,student,university,Courses,,mockups/macos/light/cs-contact-email-handoff.svg
+cs-materials,Course materials,04 · Study materials,student,university,Courses,cs-course,mockups/macos/light/cs-materials.svg
+cs-source,Week 4 loops lecture notes.pdf,04 · Study materials,student,university,Courses,cs-materials,mockups/macos/light/cs-source.svg
+cs-paper,Programming practice exam.pdf,04 · Study materials,student,university,Courses,cs-materials,mockups/macos/light/cs-paper.svg
+cs-material-add,Add personal material,04 · Study materials,student,university,Courses,cs-materials,mockups/macos/light/cs-material-add.svg
+cs-material-picker,Choose a file,04 · Study materials,student,university,Courses,cs-material-add,mockups/macos/light/cs-material-picker.svg
+cs-material-review,Review imported material,04 · Study materials,student,university,Courses,cs-material-add,mockups/macos/light/cs-material-review.svg
+cs-material-error,Material could not be imported,04 · Study materials,student,university,Courses,cs-materials,mockups/macos/light/cs-material-error.svg
+cs-material-success,Material added,04 · Study materials,student,university,Courses,,mockups/macos/light/cs-material-success.svg
+cs-readiness-detail,Course readiness,06 · Readiness and evidence,student,university,Readiness,readiness-university,mockups/macos/light/cs-readiness-detail.svg
+cs-topic-0,Loops,06 · Readiness and evidence,student,university,Readiness,cs-readiness-detail,mockups/macos/light/cs-topic-0.svg
+cs-topic-practice-0,Practise Loops,05 · Practice and exams,student,university,Practice,cs-topic-0,mockups/macos/light/cs-topic-practice-0.svg
+cs-topic-tutor-0,Tutor · Loops,05 · Practice and exams,student,university,Courses,cs-topic-0,mockups/macos/light/cs-topic-tutor-0.svg
+cs-topic-1,Functions,06 · Readiness and evidence,student,university,Readiness,cs-readiness-detail,mockups/macos/light/cs-topic-1.svg
+cs-topic-practice-1,Practise Functions,05 · Practice and exams,student,university,Practice,cs-topic-1,mockups/macos/light/cs-topic-practice-1.svg
+cs-topic-tutor-1,Tutor · Functions,05 · Practice and exams,student,university,Courses,cs-topic-1,mockups/macos/light/cs-topic-tutor-1.svg
+cs-topic-2,Data types,06 · Readiness and evidence,student,university,Readiness,cs-readiness-detail,mockups/macos/light/cs-topic-2.svg
+cs-topic-practice-2,Practise Data types,05 · Practice and exams,student,university,Practice,cs-topic-2,mockups/macos/light/cs-topic-practice-2.svg
+cs-topic-tutor-2,Tutor · Data types,05 · Practice and exams,student,university,Courses,cs-topic-2,mockups/macos/light/cs-topic-tutor-2.svg
+cs-exam-plan,Exam plan,05 · Practice and exams,student,university,Practice,cs-course,mockups/macos/light/cs-exam-plan.svg
+cs-exam-date,Edit exam date,05 · Practice and exams,student,university,Practice,cs-exam-plan,mockups/macos/light/cs-exam-date.svg
+cs-exam-date-saved,Exam date saved,05 · Practice and exams,student,university,Practice,,mockups/macos/light/cs-exam-date-saved.svg
+cs-practice-setup,Set up practice,05 · Practice and exams,student,university,Practice,cs-course,mockups/macos/light/cs-practice-setup.svg
+cs-practice-guided,Guided practice,05 · Practice and exams,student,university,Practice,cs-practice-setup,mockups/macos/light/cs-practice-guided.svg
+cs-practice-independent,Independent practice,05 · Practice and exams,student,university,Practice,cs-practice-setup,mockups/macos/light/cs-practice-independent.svg
+cs-question,Practice session,05 · Practice and exams,student,university,Practice,cs-practice-setup,mockups/macos/light/cs-question.svg
+cs-question-independent,Independent practice,05 · Practice and exams,student,university,Practice,cs-practice-setup,mockups/macos/light/cs-question-independent.svg
+cs-working,Attach handwritten working,05 · Practice and exams,student,university,Practice,cs-question,mockups/macos/light/cs-working.svg
+cs-working-preview,Review handwritten working,05 · Practice and exams,student,university,Practice,cs-working,mockups/macos/light/cs-working-preview.svg
+cs-hint,A hint to get started,05 · Practice and exams,student,university,Practice,cs-question,mockups/macos/light/cs-hint.svg
+cs-feedback,Review your working,05 · Practice and exams,student,university,Practice,cs-question,mockups/macos/light/cs-feedback.svg
+cs-feedback-independent,Review your working,05 · Practice and exams,student,university,Practice,cs-question,mockups/macos/light/cs-feedback-independent.svg
+cs-retry,Try again,05 · Practice and exams,student,university,Practice,cs-feedback,mockups/macos/light/cs-retry.svg
+cs-correct,Working checked,05 · Practice and exams,student,university,Practice,,mockups/macos/light/cs-correct.svg
+cs-next-question,Continue practice,05 · Practice and exams,student,university,Practice,cs-correct,mockups/macos/light/cs-next-question.svg
+cs-next-feedback,Practice feedback,05 · Practice and exams,student,university,Practice,,mockups/macos/light/cs-next-feedback.svg
+cs-practice-exit,Leave practice session?,05 · Practice and exams,student,university,Practice,cs-question,mockups/macos/light/cs-practice-exit.svg
+cs-complete,Study session summary,05 · Practice and exams,student,university,Practice,,mockups/macos/light/cs-complete.svg
+cs-history,Practice history,08 · Study record and Career DNA,student,university,Study record,record-university,mockups/macos/light/cs-history.svg
+cs-evidence-independent,Attempt evidence,08 · Study record and Career DNA,student,university,Study record,cs-history,mockups/macos/light/cs-evidence-independent.svg
+cs-evidence-assisted,Attempt evidence,08 · Study record and Career DNA,student,university,Study record,cs-history,mockups/macos/light/cs-evidence-assisted.svg
+cs-exam-setup,Set up exam simulation,05 · Practice and exams,student,university,Practice,cs-exam-plan,mockups/macos/light/cs-exam-setup.svg
+cs-exam-question,Timed practice exam,05 · Practice and exams,student,university,Practice,,mockups/macos/light/cs-exam-question.svg
+cs-exam-flagged,Timed practice exam,05 · Practice and exams,student,university,Practice,,mockups/macos/light/cs-exam-flagged.svg
+cs-exam-next,Timed practice exam,05 · Practice and exams,student,university,Practice,,mockups/macos/light/cs-exam-next.svg
+cs-exam-review,Review exam answers,05 · Practice and exams,student,university,Practice,,mockups/macos/light/cs-exam-review.svg
+cs-exam-submit,Submit practice exam?,05 · Practice and exams,student,university,Practice,cs-exam-review,mockups/macos/light/cs-exam-submit.svg
+cs-exam-marking,Reviewing your exam,05 · Practice and exams,student,university,Practice,,mockups/macos/light/cs-exam-marking.svg
+cs-exam-results,Practice exam results,05 · Practice and exams,student,university,Practice,,mockups/macos/light/cs-exam-results.svg
+cs-exam-answer,Review marked answer,05 · Practice and exams,student,university,Practice,cs-exam-results,mockups/macos/light/cs-exam-answer.svg
+cs-exam-exit,Leave timed practice?,05 · Practice and exams,student,university,Practice,cs-exam-question,mockups/macos/light/cs-exam-exit.svg
+cs-exam-resume,Timed exam in progress,05 · Practice and exams,student,university,Practice,,mockups/macos/light/cs-exam-resume.svg
+cs-exam-timeout,Time is up,05 · Practice and exams,student,university,Practice,,mockups/macos/light/cs-exam-timeout.svg
+cs-tutor,Tutor conversation,05 · Practice and exams,student,university,Courses,cs-course,mockups/macos/light/cs-tutor.svg
+cs-tutor-hint,Tutor conversation,05 · Practice and exams,student,university,Courses,cs-tutor,mockups/macos/light/cs-tutor-hint.svg
+cs-tutor-sent,Tutor conversation,05 · Practice and exams,student,university,Courses,cs-tutor,mockups/macos/light/cs-tutor-sent.svg
+cs-tutor-assessment,Tutor conversation,05 · Practice and exams,student,university,Courses,cs-tutor,mockups/macos/light/cs-tutor-assessment.svg
+cs-tutor-attach,Attach to tutor conversation,05 · Practice and exams,student,university,Courses,cs-tutor,mockups/macos/light/cs-tutor-attach.svg
+cs-tutor-attach-review,Review tutor attachment,05 · Practice and exams,student,university,Courses,cs-tutor-attach,mockups/macos/light/cs-tutor-attach-review.svg
+cs-tutor-voice,Talk to Sigmar,05 · Practice and exams,student,university,Courses,cs-tutor,mockups/macos/light/cs-tutor-voice.svg
+cs-tutor-transcript,Review voice transcript,05 · Practice and exams,student,university,Courses,cs-tutor,mockups/macos/light/cs-tutor-transcript.svg
+cs-tutor-unavailable,Tutor is temporarily unavailable,05 · Practice and exams,student,university,Courses,cs-tutor,mockups/macos/light/cs-tutor-unavailable.svg
+cs-guild,COMP1001 · Semester 1,07 · Study Guilds,student,university,Study Guilds,guilds-university,mockups/macos/light/cs-guild.svg
+cs-guild-submit,Submit a study resource,07 · Study Guilds,student,university,Study Guilds,cs-guild,mockups/macos/light/cs-guild-submit.svg
+cs-guild-submit-review,Review shared resource,07 · Study Guilds,student,university,Study Guilds,cs-guild-submit,mockups/macos/light/cs-guild-submit-review.svg
+cs-guild-pending,Resource submitted,07 · Study Guilds,student,university,Study Guilds,,mockups/macos/light/cs-guild-pending.svg
+cs-guild-withdraw,Withdraw resource submission?,07 · Study Guilds,student,university,Study Guilds,cs-guild-pending,mockups/macos/light/cs-guild-withdraw.svg
+cs-guild-withdrawn,Resource withdrawn,07 · Study Guilds,student,university,Study Guilds,,mockups/macos/light/cs-guild-withdrawn.svg
+cs-guild-declined,Resource not approved,07 · Study Guilds,student,university,Study Guilds,,mockups/macos/light/cs-guild-declined.svg
+cs-guild-sharing,Guild sharing rules,07 · Study Guilds,student,university,Study Guilds,cs-guild,mockups/macos/light/cs-guild-sharing.svg
+cs-guild-membership,Course Guild membership,07 · Study Guilds,student,university,Study Guilds,cs-guild,mockups/macos/light/cs-guild-membership.svg
+econ-course,Principles of Economics,02 · Course directory,student,university,Courses,courses-university,mockups/macos/light/econ-course.svg
+econ-moderator,Course moderator,02 · Course directory,student,university,Courses,econ-course,mockups/macos/light/econ-moderator.svg
+econ-contact-phone,Phone course moderator,02 · Course directory,student,university,Courses,econ-moderator,mockups/macos/light/econ-contact-phone.svg
+econ-contact-phone-handoff,Contact handoff,02 · Course directory,student,university,Courses,,mockups/macos/light/econ-contact-phone-handoff.svg
+econ-materials,Course materials,04 · Study materials,student,university,Courses,econ-course,mockups/macos/light/econ-materials.svg
+econ-source,Demand and supply lecture notes.pdf,04 · Study materials,student,university,Courses,econ-materials,mockups/macos/light/econ-source.svg
+econ-paper,Economics practice paper.pdf,04 · Study materials,student,university,Courses,econ-materials,mockups/macos/light/econ-paper.svg
+econ-material-add,Add personal material,04 · Study materials,student,university,Courses,econ-materials,mockups/macos/light/econ-material-add.svg
+econ-material-picker,Choose a file,04 · Study materials,student,university,Courses,econ-material-add,mockups/macos/light/econ-material-picker.svg
+econ-material-review,Review imported material,04 · Study materials,student,university,Courses,econ-material-add,mockups/macos/light/econ-material-review.svg
+econ-material-error,Material could not be imported,04 · Study materials,student,university,Courses,econ-materials,mockups/macos/light/econ-material-error.svg
+econ-material-success,Material added,04 · Study materials,student,university,Courses,,mockups/macos/light/econ-material-success.svg
+econ-readiness-detail,Course readiness,06 · Readiness and evidence,student,university,Readiness,readiness-university,mockups/macos/light/econ-readiness-detail.svg
+econ-topic-0,Demand and supply,06 · Readiness and evidence,student,university,Readiness,econ-readiness-detail,mockups/macos/light/econ-topic-0.svg
+econ-topic-practice-0,Practise Demand and supply,05 · Practice and exams,student,university,Practice,econ-topic-0,mockups/macos/light/econ-topic-practice-0.svg
+econ-topic-tutor-0,Tutor · Demand and supply,05 · Practice and exams,student,university,Courses,econ-topic-0,mockups/macos/light/econ-topic-tutor-0.svg
+econ-topic-1,Elasticity,06 · Readiness and evidence,student,university,Readiness,econ-readiness-detail,mockups/macos/light/econ-topic-1.svg
+econ-topic-practice-1,Practise Elasticity,05 · Practice and exams,student,university,Practice,econ-topic-1,mockups/macos/light/econ-topic-practice-1.svg
+econ-topic-tutor-1,Tutor · Elasticity,05 · Practice and exams,student,university,Courses,econ-topic-1,mockups/macos/light/econ-topic-tutor-1.svg
+econ-topic-2,Market equilibrium,06 · Readiness and evidence,student,university,Readiness,econ-readiness-detail,mockups/macos/light/econ-topic-2.svg
+econ-topic-practice-2,Practise Market equilibrium,05 · Practice and exams,student,university,Practice,econ-topic-2,mockups/macos/light/econ-topic-practice-2.svg
+econ-topic-tutor-2,Tutor · Market equilibrium,05 · Practice and exams,student,university,Courses,econ-topic-2,mockups/macos/light/econ-topic-tutor-2.svg
+econ-exam-plan,Exam plan,05 · Practice and exams,student,university,Practice,econ-course,mockups/macos/light/econ-exam-plan.svg
+econ-exam-date,Edit exam date,05 · Practice and exams,student,university,Practice,econ-exam-plan,mockups/macos/light/econ-exam-date.svg
+econ-exam-date-saved,Exam date saved,05 · Practice and exams,student,university,Practice,,mockups/macos/light/econ-exam-date-saved.svg
+econ-practice-setup,Set up practice,05 · Practice and exams,student,university,Practice,econ-course,mockups/macos/light/econ-practice-setup.svg
+econ-practice-guided,Guided practice,05 · Practice and exams,student,university,Practice,econ-practice-setup,mockups/macos/light/econ-practice-guided.svg
+econ-practice-independent,Independent practice,05 · Practice and exams,student,university,Practice,econ-practice-setup,mockups/macos/light/econ-practice-independent.svg
+econ-question,Practice session,05 · Practice and exams,student,university,Practice,econ-practice-setup,mockups/macos/light/econ-question.svg
+econ-question-independent,Independent practice,05 · Practice and exams,student,university,Practice,econ-practice-setup,mockups/macos/light/econ-question-independent.svg
+econ-working,Attach handwritten working,05 · Practice and exams,student,university,Practice,econ-question,mockups/macos/light/econ-working.svg
+econ-working-preview,Review handwritten working,05 · Practice and exams,student,university,Practice,econ-working,mockups/macos/light/econ-working-preview.svg
+econ-hint,A hint to get started,05 · Practice and exams,student,university,Practice,econ-question,mockups/macos/light/econ-hint.svg
+econ-feedback,Review your working,05 · Practice and exams,student,university,Practice,econ-question,mockups/macos/light/econ-feedback.svg
+econ-feedback-independent,Review your working,05 · Practice and exams,student,university,Practice,econ-question,mockups/macos/light/econ-feedback-independent.svg
+econ-retry,Try again,05 · Practice and exams,student,university,Practice,econ-feedback,mockups/macos/light/econ-retry.svg
+econ-correct,Working checked,05 · Practice and exams,student,university,Practice,,mockups/macos/light/econ-correct.svg
+econ-next-question,Continue practice,05 · Practice and exams,student,university,Practice,econ-correct,mockups/macos/light/econ-next-question.svg
+econ-next-feedback,Practice feedback,05 · Practice and exams,student,university,Practice,,mockups/macos/light/econ-next-feedback.svg
+econ-practice-exit,Leave practice session?,05 · Practice and exams,student,university,Practice,econ-question,mockups/macos/light/econ-practice-exit.svg
+econ-complete,Study session summary,05 · Practice and exams,student,university,Practice,,mockups/macos/light/econ-complete.svg
+econ-history,Practice history,08 · Study record and Career DNA,student,university,Study record,record-university,mockups/macos/light/econ-history.svg
+econ-evidence-independent,Attempt evidence,08 · Study record and Career DNA,student,university,Study record,econ-history,mockups/macos/light/econ-evidence-independent.svg
+econ-evidence-assisted,Attempt evidence,08 · Study record and Career DNA,student,university,Study record,econ-history,mockups/macos/light/econ-evidence-assisted.svg
+econ-exam-setup,Set up exam simulation,05 · Practice and exams,student,university,Practice,econ-exam-plan,mockups/macos/light/econ-exam-setup.svg
+econ-exam-question,Timed practice exam,05 · Practice and exams,student,university,Practice,,mockups/macos/light/econ-exam-question.svg
+econ-exam-flagged,Timed practice exam,05 · Practice and exams,student,university,Practice,,mockups/macos/light/econ-exam-flagged.svg
+econ-exam-next,Timed practice exam,05 · Practice and exams,student,university,Practice,,mockups/macos/light/econ-exam-next.svg
+econ-exam-review,Review exam answers,05 · Practice and exams,student,university,Practice,,mockups/macos/light/econ-exam-review.svg
+econ-exam-submit,Submit practice exam?,05 · Practice and exams,student,university,Practice,econ-exam-review,mockups/macos/light/econ-exam-submit.svg
+econ-exam-marking,Reviewing your exam,05 · Practice and exams,student,university,Practice,,mockups/macos/light/econ-exam-marking.svg
+econ-exam-results,Practice exam results,05 · Practice and exams,student,university,Practice,,mockups/macos/light/econ-exam-results.svg
+econ-exam-answer,Review marked answer,05 · Practice and exams,student,university,Practice,econ-exam-results,mockups/macos/light/econ-exam-answer.svg
+econ-exam-exit,Leave timed practice?,05 · Practice and exams,student,university,Practice,econ-exam-question,mockups/macos/light/econ-exam-exit.svg
+econ-exam-resume,Timed exam in progress,05 · Practice and exams,student,university,Practice,,mockups/macos/light/econ-exam-resume.svg
+econ-exam-timeout,Time is up,05 · Practice and exams,student,university,Practice,,mockups/macos/light/econ-exam-timeout.svg
+econ-tutor,Tutor conversation,05 · Practice and exams,student,university,Courses,econ-course,mockups/macos/light/econ-tutor.svg
+econ-tutor-hint,Tutor conversation,05 · Practice and exams,student,university,Courses,econ-tutor,mockups/macos/light/econ-tutor-hint.svg
+econ-tutor-sent,Tutor conversation,05 · Practice and exams,student,university,Courses,econ-tutor,mockups/macos/light/econ-tutor-sent.svg
+econ-tutor-assessment,Tutor conversation,05 · Practice and exams,student,university,Courses,econ-tutor,mockups/macos/light/econ-tutor-assessment.svg
+econ-tutor-attach,Attach to tutor conversation,05 · Practice and exams,student,university,Courses,econ-tutor,mockups/macos/light/econ-tutor-attach.svg
+econ-tutor-attach-review,Review tutor attachment,05 · Practice and exams,student,university,Courses,econ-tutor-attach,mockups/macos/light/econ-tutor-attach-review.svg
+econ-tutor-voice,Talk to Sigmar,05 · Practice and exams,student,university,Courses,econ-tutor,mockups/macos/light/econ-tutor-voice.svg
+econ-tutor-transcript,Review voice transcript,05 · Practice and exams,student,university,Courses,econ-tutor,mockups/macos/light/econ-tutor-transcript.svg
+econ-tutor-unavailable,Tutor is temporarily unavailable,05 · Practice and exams,student,university,Courses,econ-tutor,mockups/macos/light/econ-tutor-unavailable.svg
+econ-guild,ECON1001 · Semester 1,07 · Study Guilds,student,university,Study Guilds,guilds-university,mockups/macos/light/econ-guild.svg
+econ-guild-submit,Submit a study resource,07 · Study Guilds,student,university,Study Guilds,econ-guild,mockups/macos/light/econ-guild-submit.svg
+econ-guild-submit-review,Review shared resource,07 · Study Guilds,student,university,Study Guilds,econ-guild-submit,mockups/macos/light/econ-guild-submit-review.svg
+econ-guild-pending,Resource submitted,07 · Study Guilds,student,university,Study Guilds,,mockups/macos/light/econ-guild-pending.svg
+econ-guild-withdraw,Withdraw resource submission?,07 · Study Guilds,student,university,Study Guilds,econ-guild-pending,mockups/macos/light/econ-guild-withdraw.svg
+econ-guild-withdrawn,Resource withdrawn,07 · Study Guilds,student,university,Study Guilds,,mockups/macos/light/econ-guild-withdrawn.svg
+econ-guild-declined,Resource not approved,07 · Study Guilds,student,university,Study Guilds,,mockups/macos/light/econ-guild-declined.svg
+econ-guild-sharing,Guild sharing rules,07 · Study Guilds,student,university,Study Guilds,econ-guild,mockups/macos/light/econ-guild-sharing.svg
+econ-guild-membership,Course Guild membership,07 · Study Guilds,student,university,Study Guilds,econ-guild,mockups/macos/light/econ-guild-membership.svg
+personal-course,Statistics revision,02 · Course directory,student,personal,Courses,courses-personal,mockups/macos/light/personal-course.svg
+personal-materials,Course materials,04 · Study materials,student,personal,Courses,personal-course,mockups/macos/light/personal-materials.svg
+personal-source,Statistics notes.pdf,04 · Study materials,student,personal,Courses,personal-materials,mockups/macos/light/personal-source.svg
+personal-paper,Statistics practice questions.pdf,04 · Study materials,student,personal,Courses,personal-materials,mockups/macos/light/personal-paper.svg
+personal-material-add,Add personal material,04 · Study materials,student,personal,Courses,personal-materials,mockups/macos/light/personal-material-add.svg
+personal-material-picker,Choose a file,04 · Study materials,student,personal,Courses,personal-material-add,mockups/macos/light/personal-material-picker.svg
+personal-material-review,Review imported material,04 · Study materials,student,personal,Courses,personal-material-add,mockups/macos/light/personal-material-review.svg
+personal-material-error,Material could not be imported,04 · Study materials,student,personal,Courses,personal-materials,mockups/macos/light/personal-material-error.svg
+personal-material-success,Material added,04 · Study materials,student,personal,Courses,,mockups/macos/light/personal-material-success.svg
+personal-readiness-detail,Course readiness,06 · Readiness and evidence,student,personal,Readiness,readiness-personal,mockups/macos/light/personal-readiness-detail.svg
+personal-topic-0,Descriptive statistics,06 · Readiness and evidence,student,personal,Readiness,personal-readiness-detail,mockups/macos/light/personal-topic-0.svg
+personal-topic-practice-0,Practise Descriptive statistics,05 · Practice and exams,student,personal,Practice,personal-topic-0,mockups/macos/light/personal-topic-practice-0.svg
+personal-topic-tutor-0,Tutor · Descriptive statistics,05 · Practice and exams,student,personal,Courses,personal-topic-0,mockups/macos/light/personal-topic-tutor-0.svg
+personal-topic-1,Sampling,06 · Readiness and evidence,student,personal,Readiness,personal-readiness-detail,mockups/macos/light/personal-topic-1.svg
+personal-topic-practice-1,Practise Sampling,05 · Practice and exams,student,personal,Practice,personal-topic-1,mockups/macos/light/personal-topic-practice-1.svg
+personal-topic-tutor-1,Tutor · Sampling,05 · Practice and exams,student,personal,Courses,personal-topic-1,mockups/macos/light/personal-topic-tutor-1.svg
+personal-exam-plan,Exam plan,05 · Practice and exams,student,personal,Practice,personal-course,mockups/macos/light/personal-exam-plan.svg
+personal-exam-date,Edit exam date,05 · Practice and exams,student,personal,Practice,personal-exam-plan,mockups/macos/light/personal-exam-date.svg
+personal-exam-date-saved,Exam date saved,05 · Practice and exams,student,personal,Practice,,mockups/macos/light/personal-exam-date-saved.svg
+personal-practice-setup,Set up practice,05 · Practice and exams,student,personal,Practice,personal-course,mockups/macos/light/personal-practice-setup.svg
+personal-practice-guided,Guided practice,05 · Practice and exams,student,personal,Practice,personal-practice-setup,mockups/macos/light/personal-practice-guided.svg
+personal-practice-independent,Independent practice,05 · Practice and exams,student,personal,Practice,personal-practice-setup,mockups/macos/light/personal-practice-independent.svg
+personal-question,Practice session,05 · Practice and exams,student,personal,Practice,personal-practice-setup,mockups/macos/light/personal-question.svg
+personal-question-independent,Independent practice,05 · Practice and exams,student,personal,Practice,personal-practice-setup,mockups/macos/light/personal-question-independent.svg
+personal-working,Attach handwritten working,05 · Practice and exams,student,personal,Practice,personal-question,mockups/macos/light/personal-working.svg
+personal-working-preview,Review handwritten working,05 · Practice and exams,student,personal,Practice,personal-working,mockups/macos/light/personal-working-preview.svg
+personal-hint,A hint to get started,05 · Practice and exams,student,personal,Practice,personal-question,mockups/macos/light/personal-hint.svg
+personal-feedback,Review your working,05 · Practice and exams,student,personal,Practice,personal-question,mockups/macos/light/personal-feedback.svg
+personal-feedback-independent,Review your working,05 · Practice and exams,student,personal,Practice,personal-question,mockups/macos/light/personal-feedback-independent.svg
+personal-retry,Try again,05 · Practice and exams,student,personal,Practice,personal-feedback,mockups/macos/light/personal-retry.svg
+personal-correct,Working checked,05 · Practice and exams,student,personal,Practice,,mockups/macos/light/personal-correct.svg
+personal-next-question,Continue practice,05 · Practice and exams,student,personal,Practice,personal-correct,mockups/macos/light/personal-next-question.svg
+personal-next-feedback,Practice feedback,05 · Practice and exams,student,personal,Practice,,mockups/macos/light/personal-next-feedback.svg
+personal-practice-exit,Leave practice session?,05 · Practice and exams,student,personal,Practice,personal-question,mockups/macos/light/personal-practice-exit.svg
+personal-complete,Study session summary,05 · Practice and exams,student,personal,Practice,,mockups/macos/light/personal-complete.svg
+personal-history,Practice history,08 · Study record and Career DNA,student,personal,Study record,record-personal,mockups/macos/light/personal-history.svg
+personal-evidence-independent,Attempt evidence,08 · Study record and Career DNA,student,personal,Study record,personal-history,mockups/macos/light/personal-evidence-independent.svg
+personal-evidence-assisted,Attempt evidence,08 · Study record and Career DNA,student,personal,Study record,personal-history,mockups/macos/light/personal-evidence-assisted.svg
+personal-exam-setup,Set up exam simulation,05 · Practice and exams,student,personal,Practice,personal-exam-plan,mockups/macos/light/personal-exam-setup.svg
+personal-exam-question,Timed practice exam,05 · Practice and exams,student,personal,Practice,,mockups/macos/light/personal-exam-question.svg
+personal-exam-flagged,Timed practice exam,05 · Practice and exams,student,personal,Practice,,mockups/macos/light/personal-exam-flagged.svg
+personal-exam-next,Timed practice exam,05 · Practice and exams,student,personal,Practice,,mockups/macos/light/personal-exam-next.svg
+personal-exam-review,Review exam answers,05 · Practice and exams,student,personal,Practice,,mockups/macos/light/personal-exam-review.svg
+personal-exam-submit,Submit practice exam?,05 · Practice and exams,student,personal,Practice,personal-exam-review,mockups/macos/light/personal-exam-submit.svg
+personal-exam-marking,Reviewing your exam,05 · Practice and exams,student,personal,Practice,,mockups/macos/light/personal-exam-marking.svg
+personal-exam-results,Practice exam results,05 · Practice and exams,student,personal,Practice,,mockups/macos/light/personal-exam-results.svg
+personal-exam-answer,Review marked answer,05 · Practice and exams,student,personal,Practice,personal-exam-results,mockups/macos/light/personal-exam-answer.svg
+personal-exam-exit,Leave timed practice?,05 · Practice and exams,student,personal,Practice,personal-exam-question,mockups/macos/light/personal-exam-exit.svg
+personal-exam-resume,Timed exam in progress,05 · Practice and exams,student,personal,Practice,,mockups/macos/light/personal-exam-resume.svg
+personal-exam-timeout,Time is up,05 · Practice and exams,student,personal,Practice,,mockups/macos/light/personal-exam-timeout.svg
+personal-tutor,Tutor conversation,05 · Practice and exams,student,personal,Courses,personal-course,mockups/macos/light/personal-tutor.svg
+personal-tutor-hint,Tutor conversation,05 · Practice and exams,student,personal,Courses,personal-tutor,mockups/macos/light/personal-tutor-hint.svg
+personal-tutor-sent,Tutor conversation,05 · Practice and exams,student,personal,Courses,personal-tutor,mockups/macos/light/personal-tutor-sent.svg
+personal-tutor-assessment,Tutor conversation,05 · Practice and exams,student,personal,Courses,personal-tutor,mockups/macos/light/personal-tutor-assessment.svg
+personal-tutor-attach,Attach to tutor conversation,05 · Practice and exams,student,personal,Courses,personal-tutor,mockups/macos/light/personal-tutor-attach.svg
+personal-tutor-attach-review,Review tutor attachment,05 · Practice and exams,student,personal,Courses,personal-tutor-attach,mockups/macos/light/personal-tutor-attach-review.svg
+personal-tutor-voice,Talk to Sigmar,05 · Practice and exams,student,personal,Courses,personal-tutor,mockups/macos/light/personal-tutor-voice.svg
+personal-tutor-transcript,Review voice transcript,05 · Practice and exams,student,personal,Courses,personal-tutor,mockups/macos/light/personal-tutor-transcript.svg
+personal-tutor-unavailable,Tutor is temporarily unavailable,05 · Practice and exams,student,personal,Courses,personal-tutor,mockups/macos/light/personal-tutor-unavailable.svg
+readiness-method,How readiness works,06 · Readiness and evidence,student,school,Readiness,readiness,mockups/macos/light/readiness-method.svg
+privacy,Study privacy and sharing,08 · Study record and Career DNA,student,school,Study record,record,mockups/macos/light/privacy.svg
+consent-review,Review readiness sharing,08 · Study record and Career DNA,student,school,Study record,privacy,mockups/macos/light/consent-review.svg
+consent-selected,Confirm readiness sharing,08 · Study record and Career DNA,student,school,Study record,consent-review,mockups/macos/light/consent-selected.svg
+consent-private,Study record remains private,08 · Study record and Career DNA,student,school,Study record,,mockups/macos/light/consent-private.svg
+consent-granted,Readiness sharing · proposed outcome,08 · Study record and Career DNA,student,school,Study record,,mockups/macos/light/consent-granted.svg
+consent-withdraw,Withdraw readiness sharing?,08 · Study record and Career DNA,student,school,Study record,consent-granted,mockups/macos/light/consent-withdraw.svg
+career-review,Review Career DNA,08 · Study record and Career DNA,student,school,Study record,record,mockups/macos/light/career-review.svg
+career-confirm,Confirm Career DNA update,08 · Study record and Career DNA,student,school,Study record,career-review,mockups/macos/light/career-confirm.svg
+career-saved,Study evidence saved to My.Career,08 · Study record and Career DNA,student,school,Study record,,mockups/macos/light/career-saved.svg
+record-export,Export study record,08 · Study record and Career DNA,student,school,Study record,record,mockups/macos/light/record-export.svg
+record-export-ready,Study record export ready,08 · Study record and Career DNA,student,school,Study record,,mockups/macos/light/record-export-ready.svg
+inst-school-courses,Manage courses,10 · Institution courses and moderation,institution,school,Courses,,mockups/macos/light/inst-school-courses.svg
+inst-school-create,Create institution course,10 · Institution courses and moderation,institution,school,Courses,inst-school-courses,mockups/macos/light/inst-school-create.svg
+inst-school-create-moderator,Set course moderator,10 · Institution courses and moderation,institution,school,Courses,inst-school-create,mockups/macos/light/inst-school-create-moderator.svg
+inst-school-create-review,Review new course,10 · Institution courses and moderation,institution,school,Courses,inst-school-create-moderator,mockups/macos/light/inst-school-create-review.svg
+inst-school-create-saved,Course draft saved,10 · Institution courses and moderation,institution,school,Courses,,mockups/macos/light/inst-school-create-saved.svg
+inst-school-queue,Review queue,11 · Institution resources and queue,institution,school,Review queue,,mockups/macos/light/inst-school-queue.svg
+inst-school-readiness,Class readiness,12 · Institutional readiness and governance,institution,school,Readiness,,mockups/macos/light/inst-school-readiness.svg
+inst-school-access-policy,Institution readiness access,12 · Institutional readiness and governance,institution,school,Readiness,inst-school-readiness,mockups/macos/light/inst-school-access-policy.svg
+bio-inst-course,Biology,10 · Institution courses and moderation,institution,school,Courses,inst-school-courses,mockups/macos/light/bio-inst-course.svg
+bio-inst-edit,Edit course details,10 · Institution courses and moderation,institution,school,Courses,bio-inst-course,mockups/macos/light/bio-inst-edit.svg
+bio-inst-edit-saved,Course details saved,10 · Institution courses and moderation,institution,school,Courses,,mockups/macos/light/bio-inst-edit-saved.svg
+bio-inst-moderator,Moderator settings,10 · Institution courses and moderation,institution,school,Courses,bio-inst-course,mockups/macos/light/bio-inst-moderator.svg
+bio-inst-moderator-assignment,Review moderator assignment,10 · Institution courses and moderation,institution,school,Courses,bio-inst-moderator,mockups/macos/light/bio-inst-moderator-assignment.svg
+bio-inst-moderator-assigned,Moderator assignment saved,10 · Institution courses and moderation,institution,school,Courses,,mockups/macos/light/bio-inst-moderator-assigned.svg
+bio-inst-moderator-preview,Preview student contact view,10 · Institution courses and moderation,institution,school,Courses,bio-inst-moderator,mockups/macos/light/bio-inst-moderator-preview.svg
+bio-inst-moderator-saved,Moderator contact settings saved,10 · Institution courses and moderation,institution,school,Courses,,mockups/macos/light/bio-inst-moderator-saved.svg
+bio-inst-materials,Manage course materials,11 · Institution resources and queue,institution,school,Courses,bio-inst-course,mockups/macos/light/bio-inst-materials.svg
+bio-inst-source-detail,Course source details,11 · Institution resources and queue,institution,school,Courses,bio-inst-materials,mockups/macos/light/bio-inst-source-detail.svg
+bio-inst-source-remove,Remove course source?,11 · Institution resources and queue,institution,school,Courses,bio-inst-source-detail,mockups/macos/light/bio-inst-source-remove.svg
+bio-inst-source-removed,Source removed,11 · Institution resources and queue,institution,school,Courses,,mockups/macos/light/bio-inst-source-removed.svg
+bio-inst-source-add,Add course material,11 · Institution resources and queue,institution,school,Courses,bio-inst-materials,mockups/macos/light/bio-inst-source-add.svg
+bio-inst-source-review,Review source import,11 · Institution resources and queue,institution,school,Courses,bio-inst-source-add,mockups/macos/light/bio-inst-source-review.svg
+bio-inst-source-publish,Publish course source?,11 · Institution resources and queue,institution,school,Courses,bio-inst-source-review,mockups/macos/light/bio-inst-source-publish.svg
+bio-inst-source-published,Course material published,11 · Institution resources and queue,institution,school,Courses,,mockups/macos/light/bio-inst-source-published.svg
+bio-inst-topics,Course topic map,11 · Institution resources and queue,institution,school,Courses,bio-inst-course,mockups/macos/light/bio-inst-topics.svg
+bio-inst-topics-edit,Edit course topic map,11 · Institution resources and queue,institution,school,Courses,bio-inst-topics,mockups/macos/light/bio-inst-topics-edit.svg
+bio-inst-topics-saved,Topic map saved,11 · Institution resources and queue,institution,school,Courses,,mockups/macos/light/bio-inst-topics-saved.svg
+bio-inst-resource-review,Review submitted resource,11 · Institution resources and queue,institution,school,Review queue,inst-school-queue,mockups/macos/light/bio-inst-resource-review.svg
+bio-inst-resource-approve,Approve shared resource?,11 · Institution resources and queue,institution,school,Review queue,bio-inst-resource-review,mockups/macos/light/bio-inst-resource-approve.svg
+bio-inst-resource-approved,Resource approved,11 · Institution resources and queue,institution,school,Review queue,,mockups/macos/light/bio-inst-resource-approved.svg
+bio-inst-resource-decline,Decline shared resource,11 · Institution resources and queue,institution,school,Review queue,bio-inst-resource-review,mockups/macos/light/bio-inst-resource-decline.svg
+bio-inst-resource-declined,Resource not approved,11 · Institution resources and queue,institution,school,Review queue,,mockups/macos/light/bio-inst-resource-declined.svg
+bio-inst-invite,Invite students,10 · Institution courses and moderation,institution,school,Courses,bio-inst-course,mockups/macos/light/bio-inst-invite.svg
+bio-inst-invite-review,Review student invitation,10 · Institution courses and moderation,institution,school,Courses,bio-inst-invite,mockups/macos/light/bio-inst-invite-review.svg
+bio-inst-invite-sent,Invitation sent,10 · Institution courses and moderation,institution,school,Courses,,mockups/macos/light/bio-inst-invite-sent.svg
+bio-inst-readiness,Class readiness,12 · Institutional readiness and governance,institution,school,Readiness,inst-school-readiness,mockups/macos/light/bio-inst-readiness.svg
+bio-inst-consent-blocked,Individual readiness unavailable,12 · Institutional readiness and governance,institution,school,Readiness,bio-inst-readiness,mockups/macos/light/bio-inst-consent-blocked.svg
+bio-inst-handover,Review Guild handover,12 · Institutional readiness and governance,institution,school,Courses,bio-inst-course,mockups/macos/light/bio-inst-handover.svg
+bio-inst-handover-review,Confirm course resource handover,12 · Institutional readiness and governance,institution,school,Courses,bio-inst-handover,mockups/macos/light/bio-inst-handover-review.svg
+bio-inst-handover-saved,Handover review saved,12 · Institutional readiness and governance,institution,school,Courses,,mockups/macos/light/bio-inst-handover-saved.svg
+maths-inst-course,Mathematical Methods,10 · Institution courses and moderation,institution,school,Courses,inst-school-courses,mockups/macos/light/maths-inst-course.svg
+maths-inst-edit,Edit course details,10 · Institution courses and moderation,institution,school,Courses,maths-inst-course,mockups/macos/light/maths-inst-edit.svg
+maths-inst-edit-saved,Course details saved,10 · Institution courses and moderation,institution,school,Courses,,mockups/macos/light/maths-inst-edit-saved.svg
+maths-inst-moderator,Moderator settings,10 · Institution courses and moderation,institution,school,Courses,maths-inst-course,mockups/macos/light/maths-inst-moderator.svg
+maths-inst-moderator-assignment,Review moderator assignment,10 · Institution courses and moderation,institution,school,Courses,maths-inst-moderator,mockups/macos/light/maths-inst-moderator-assignment.svg
+maths-inst-moderator-assigned,Moderator assignment saved,10 · Institution courses and moderation,institution,school,Courses,,mockups/macos/light/maths-inst-moderator-assigned.svg
+maths-inst-moderator-preview,Preview student contact view,10 · Institution courses and moderation,institution,school,Courses,maths-inst-moderator,mockups/macos/light/maths-inst-moderator-preview.svg
+maths-inst-moderator-saved,Moderator contact settings saved,10 · Institution courses and moderation,institution,school,Courses,,mockups/macos/light/maths-inst-moderator-saved.svg
+maths-inst-materials,Manage course materials,11 · Institution resources and queue,institution,school,Courses,maths-inst-course,mockups/macos/light/maths-inst-materials.svg
+maths-inst-source-detail,Course source details,11 · Institution resources and queue,institution,school,Courses,maths-inst-materials,mockups/macos/light/maths-inst-source-detail.svg
+maths-inst-source-remove,Remove course source?,11 · Institution resources and queue,institution,school,Courses,maths-inst-source-detail,mockups/macos/light/maths-inst-source-remove.svg
+maths-inst-source-removed,Source removed,11 · Institution resources and queue,institution,school,Courses,,mockups/macos/light/maths-inst-source-removed.svg
+maths-inst-source-add,Add course material,11 · Institution resources and queue,institution,school,Courses,maths-inst-materials,mockups/macos/light/maths-inst-source-add.svg
+maths-inst-source-review,Review source import,11 · Institution resources and queue,institution,school,Courses,maths-inst-source-add,mockups/macos/light/maths-inst-source-review.svg
+maths-inst-source-publish,Publish course source?,11 · Institution resources and queue,institution,school,Courses,maths-inst-source-review,mockups/macos/light/maths-inst-source-publish.svg
+maths-inst-source-published,Course material published,11 · Institution resources and queue,institution,school,Courses,,mockups/macos/light/maths-inst-source-published.svg
+maths-inst-topics,Course topic map,11 · Institution resources and queue,institution,school,Courses,maths-inst-course,mockups/macos/light/maths-inst-topics.svg
+maths-inst-topics-edit,Edit course topic map,11 · Institution resources and queue,institution,school,Courses,maths-inst-topics,mockups/macos/light/maths-inst-topics-edit.svg
+maths-inst-topics-saved,Topic map saved,11 · Institution resources and queue,institution,school,Courses,,mockups/macos/light/maths-inst-topics-saved.svg
+maths-inst-resource-review,Review submitted resource,11 · Institution resources and queue,institution,school,Review queue,inst-school-queue,mockups/macos/light/maths-inst-resource-review.svg
+maths-inst-resource-approve,Approve shared resource?,11 · Institution resources and queue,institution,school,Review queue,maths-inst-resource-review,mockups/macos/light/maths-inst-resource-approve.svg
+maths-inst-resource-approved,Resource approved,11 · Institution resources and queue,institution,school,Review queue,,mockups/macos/light/maths-inst-resource-approved.svg
+maths-inst-resource-decline,Decline shared resource,11 · Institution resources and queue,institution,school,Review queue,maths-inst-resource-review,mockups/macos/light/maths-inst-resource-decline.svg
+maths-inst-resource-declined,Resource not approved,11 · Institution resources and queue,institution,school,Review queue,,mockups/macos/light/maths-inst-resource-declined.svg
+maths-inst-invite,Invite students,10 · Institution courses and moderation,institution,school,Courses,maths-inst-course,mockups/macos/light/maths-inst-invite.svg
+maths-inst-invite-review,Review student invitation,10 · Institution courses and moderation,institution,school,Courses,maths-inst-invite,mockups/macos/light/maths-inst-invite-review.svg
+maths-inst-invite-sent,Invitation sent,10 · Institution courses and moderation,institution,school,Courses,,mockups/macos/light/maths-inst-invite-sent.svg
+maths-inst-readiness,Class readiness,12 · Institutional readiness and governance,institution,school,Readiness,inst-school-readiness,mockups/macos/light/maths-inst-readiness.svg
+maths-inst-consent-blocked,Individual readiness unavailable,12 · Institutional readiness and governance,institution,school,Readiness,maths-inst-readiness,mockups/macos/light/maths-inst-consent-blocked.svg
+maths-inst-handover,Review Guild handover,12 · Institutional readiness and governance,institution,school,Courses,maths-inst-course,mockups/macos/light/maths-inst-handover.svg
+maths-inst-handover-review,Confirm course resource handover,12 · Institutional readiness and governance,institution,school,Courses,maths-inst-handover,mockups/macos/light/maths-inst-handover-review.svg
+maths-inst-handover-saved,Handover review saved,12 · Institutional readiness and governance,institution,school,Courses,,mockups/macos/light/maths-inst-handover-saved.svg
+eng-inst-course,English,10 · Institution courses and moderation,institution,school,Courses,inst-school-courses,mockups/macos/light/eng-inst-course.svg
+eng-inst-edit,Edit course details,10 · Institution courses and moderation,institution,school,Courses,eng-inst-course,mockups/macos/light/eng-inst-edit.svg
+eng-inst-edit-saved,Course details saved,10 · Institution courses and moderation,institution,school,Courses,,mockups/macos/light/eng-inst-edit-saved.svg
+eng-inst-moderator,Moderator settings,10 · Institution courses and moderation,institution,school,Courses,eng-inst-course,mockups/macos/light/eng-inst-moderator.svg
+eng-inst-moderator-assignment,Review moderator assignment,10 · Institution courses and moderation,institution,school,Courses,eng-inst-moderator,mockups/macos/light/eng-inst-moderator-assignment.svg
+eng-inst-moderator-assigned,Moderator assignment saved,10 · Institution courses and moderation,institution,school,Courses,,mockups/macos/light/eng-inst-moderator-assigned.svg
+eng-inst-moderator-preview,Preview student contact view,10 · Institution courses and moderation,institution,school,Courses,eng-inst-moderator,mockups/macos/light/eng-inst-moderator-preview.svg
+eng-inst-moderator-saved,Moderator contact settings saved,10 · Institution courses and moderation,institution,school,Courses,,mockups/macos/light/eng-inst-moderator-saved.svg
+eng-inst-materials,Manage course materials,11 · Institution resources and queue,institution,school,Courses,eng-inst-course,mockups/macos/light/eng-inst-materials.svg
+eng-inst-source-detail,Course source details,11 · Institution resources and queue,institution,school,Courses,eng-inst-materials,mockups/macos/light/eng-inst-source-detail.svg
+eng-inst-source-remove,Remove course source?,11 · Institution resources and queue,institution,school,Courses,eng-inst-source-detail,mockups/macos/light/eng-inst-source-remove.svg
+eng-inst-source-removed,Source removed,11 · Institution resources and queue,institution,school,Courses,,mockups/macos/light/eng-inst-source-removed.svg
+eng-inst-source-add,Add course material,11 · Institution resources and queue,institution,school,Courses,eng-inst-materials,mockups/macos/light/eng-inst-source-add.svg
+eng-inst-source-review,Review source import,11 · Institution resources and queue,institution,school,Courses,eng-inst-source-add,mockups/macos/light/eng-inst-source-review.svg
+eng-inst-source-publish,Publish course source?,11 · Institution resources and queue,institution,school,Courses,eng-inst-source-review,mockups/macos/light/eng-inst-source-publish.svg
+eng-inst-source-published,Course material published,11 · Institution resources and queue,institution,school,Courses,,mockups/macos/light/eng-inst-source-published.svg
+eng-inst-topics,Course topic map,11 · Institution resources and queue,institution,school,Courses,eng-inst-course,mockups/macos/light/eng-inst-topics.svg
+eng-inst-topics-edit,Edit course topic map,11 · Institution resources and queue,institution,school,Courses,eng-inst-topics,mockups/macos/light/eng-inst-topics-edit.svg
+eng-inst-topics-saved,Topic map saved,11 · Institution resources and queue,institution,school,Courses,,mockups/macos/light/eng-inst-topics-saved.svg
+eng-inst-resource-review,Review submitted resource,11 · Institution resources and queue,institution,school,Review queue,inst-school-queue,mockups/macos/light/eng-inst-resource-review.svg
+eng-inst-resource-approve,Approve shared resource?,11 · Institution resources and queue,institution,school,Review queue,eng-inst-resource-review,mockups/macos/light/eng-inst-resource-approve.svg
+eng-inst-resource-approved,Resource approved,11 · Institution resources and queue,institution,school,Review queue,,mockups/macos/light/eng-inst-resource-approved.svg
+eng-inst-resource-decline,Decline shared resource,11 · Institution resources and queue,institution,school,Review queue,eng-inst-resource-review,mockups/macos/light/eng-inst-resource-decline.svg
+eng-inst-resource-declined,Resource not approved,11 · Institution resources and queue,institution,school,Review queue,,mockups/macos/light/eng-inst-resource-declined.svg
+eng-inst-invite,Invite students,10 · Institution courses and moderation,institution,school,Courses,eng-inst-course,mockups/macos/light/eng-inst-invite.svg
+eng-inst-invite-review,Review student invitation,10 · Institution courses and moderation,institution,school,Courses,eng-inst-invite,mockups/macos/light/eng-inst-invite-review.svg
+eng-inst-invite-sent,Invitation sent,10 · Institution courses and moderation,institution,school,Courses,,mockups/macos/light/eng-inst-invite-sent.svg
+eng-inst-readiness,Class readiness,12 · Institutional readiness and governance,institution,school,Readiness,inst-school-readiness,mockups/macos/light/eng-inst-readiness.svg
+eng-inst-consent-blocked,Individual readiness unavailable,12 · Institutional readiness and governance,institution,school,Readiness,eng-inst-readiness,mockups/macos/light/eng-inst-consent-blocked.svg
+eng-inst-handover,Review Guild handover,12 · Institutional readiness and governance,institution,school,Courses,eng-inst-course,mockups/macos/light/eng-inst-handover.svg
+eng-inst-handover-review,Confirm course resource handover,12 · Institutional readiness and governance,institution,school,Courses,eng-inst-handover,mockups/macos/light/eng-inst-handover-review.svg
+eng-inst-handover-saved,Handover review saved,12 · Institutional readiness and governance,institution,school,Courses,,mockups/macos/light/eng-inst-handover-saved.svg
+inst-university-courses,Manage courses,10 · Institution courses and moderation,institution,university,Courses,,mockups/macos/light/inst-university-courses.svg
+inst-university-create,Create institution course,10 · Institution courses and moderation,institution,university,Courses,inst-university-courses,mockups/macos/light/inst-university-create.svg
+inst-university-create-moderator,Set course moderator,10 · Institution courses and moderation,institution,university,Courses,inst-university-create,mockups/macos/light/inst-university-create-moderator.svg
+inst-university-create-review,Review new course,10 · Institution courses and moderation,institution,university,Courses,inst-university-create-moderator,mockups/macos/light/inst-university-create-review.svg
+inst-university-create-saved,Course draft saved,10 · Institution courses and moderation,institution,university,Courses,,mockups/macos/light/inst-university-create-saved.svg
+inst-university-queue,Review queue,11 · Institution resources and queue,institution,university,Review queue,,mockups/macos/light/inst-university-queue.svg
+inst-university-readiness,Unit readiness,12 · Institutional readiness and governance,institution,university,Readiness,,mockups/macos/light/inst-university-readiness.svg
+inst-university-access-policy,Institution readiness access,12 · Institutional readiness and governance,institution,university,Readiness,inst-university-readiness,mockups/macos/light/inst-university-access-policy.svg
+cs-inst-course,Introduction to Programming,10 · Institution courses and moderation,institution,university,Courses,inst-university-courses,mockups/macos/light/cs-inst-course.svg
+cs-inst-edit,Edit course details,10 · Institution courses and moderation,institution,university,Courses,cs-inst-course,mockups/macos/light/cs-inst-edit.svg
+cs-inst-edit-saved,Course details saved,10 · Institution courses and moderation,institution,university,Courses,,mockups/macos/light/cs-inst-edit-saved.svg
+cs-inst-moderator,Moderator settings,10 · Institution courses and moderation,institution,university,Courses,cs-inst-course,mockups/macos/light/cs-inst-moderator.svg
+cs-inst-moderator-assignment,Review moderator assignment,10 · Institution courses and moderation,institution,university,Courses,cs-inst-moderator,mockups/macos/light/cs-inst-moderator-assignment.svg
+cs-inst-moderator-assigned,Moderator assignment saved,10 · Institution courses and moderation,institution,university,Courses,,mockups/macos/light/cs-inst-moderator-assigned.svg
+cs-inst-moderator-preview,Preview student contact view,10 · Institution courses and moderation,institution,university,Courses,cs-inst-moderator,mockups/macos/light/cs-inst-moderator-preview.svg
+cs-inst-moderator-saved,Moderator contact settings saved,10 · Institution courses and moderation,institution,university,Courses,,mockups/macos/light/cs-inst-moderator-saved.svg
+cs-inst-materials,Manage course materials,11 · Institution resources and queue,institution,university,Courses,cs-inst-course,mockups/macos/light/cs-inst-materials.svg
+cs-inst-source-detail,Course source details,11 · Institution resources and queue,institution,university,Courses,cs-inst-materials,mockups/macos/light/cs-inst-source-detail.svg
+cs-inst-source-remove,Remove course source?,11 · Institution resources and queue,institution,university,Courses,cs-inst-source-detail,mockups/macos/light/cs-inst-source-remove.svg
+cs-inst-source-removed,Source removed,11 · Institution resources and queue,institution,university,Courses,,mockups/macos/light/cs-inst-source-removed.svg
+cs-inst-source-add,Add course material,11 · Institution resources and queue,institution,university,Courses,cs-inst-materials,mockups/macos/light/cs-inst-source-add.svg
+cs-inst-source-review,Review source import,11 · Institution resources and queue,institution,university,Courses,cs-inst-source-add,mockups/macos/light/cs-inst-source-review.svg
+cs-inst-source-publish,Publish course source?,11 · Institution resources and queue,institution,university,Courses,cs-inst-source-review,mockups/macos/light/cs-inst-source-publish.svg
+cs-inst-source-published,Course material published,11 · Institution resources and queue,institution,university,Courses,,mockups/macos/light/cs-inst-source-published.svg
+cs-inst-topics,Course topic map,11 · Institution resources and queue,institution,university,Courses,cs-inst-course,mockups/macos/light/cs-inst-topics.svg
+cs-inst-topics-edit,Edit course topic map,11 · Institution resources and queue,institution,university,Courses,cs-inst-topics,mockups/macos/light/cs-inst-topics-edit.svg
+cs-inst-topics-saved,Topic map saved,11 · Institution resources and queue,institution,university,Courses,,mockups/macos/light/cs-inst-topics-saved.svg
+cs-inst-resource-review,Review submitted resource,11 · Institution resources and queue,institution,university,Review queue,inst-university-queue,mockups/macos/light/cs-inst-resource-review.svg
+cs-inst-resource-approve,Approve shared resource?,11 · Institution resources and queue,institution,university,Review queue,cs-inst-resource-review,mockups/macos/light/cs-inst-resource-approve.svg
+cs-inst-resource-approved,Resource approved,11 · Institution resources and queue,institution,university,Review queue,,mockups/macos/light/cs-inst-resource-approved.svg
+cs-inst-resource-decline,Decline shared resource,11 · Institution resources and queue,institution,university,Review queue,cs-inst-resource-review,mockups/macos/light/cs-inst-resource-decline.svg
+cs-inst-resource-declined,Resource not approved,11 · Institution resources and queue,institution,university,Review queue,,mockups/macos/light/cs-inst-resource-declined.svg
+cs-inst-invite,Invite students,10 · Institution courses and moderation,institution,university,Courses,cs-inst-course,mockups/macos/light/cs-inst-invite.svg
+cs-inst-invite-review,Review student invitation,10 · Institution courses and moderation,institution,university,Courses,cs-inst-invite,mockups/macos/light/cs-inst-invite-review.svg
+cs-inst-invite-sent,Invitation sent,10 · Institution courses and moderation,institution,university,Courses,,mockups/macos/light/cs-inst-invite-sent.svg
+cs-inst-readiness,Unit readiness,12 · Institutional readiness and governance,institution,university,Readiness,inst-university-readiness,mockups/macos/light/cs-inst-readiness.svg
+cs-inst-consent-blocked,Individual readiness unavailable,12 · Institutional readiness and governance,institution,university,Readiness,cs-inst-readiness,mockups/macos/light/cs-inst-consent-blocked.svg
+cs-inst-handover,Review Guild handover,12 · Institutional readiness and governance,institution,university,Courses,cs-inst-course,mockups/macos/light/cs-inst-handover.svg
+cs-inst-handover-review,Confirm course resource handover,12 · Institutional readiness and governance,institution,university,Courses,cs-inst-handover,mockups/macos/light/cs-inst-handover-review.svg
+cs-inst-handover-saved,Handover review saved,12 · Institutional readiness and governance,institution,university,Courses,,mockups/macos/light/cs-inst-handover-saved.svg
+econ-inst-course,Principles of Economics,10 · Institution courses and moderation,institution,university,Courses,inst-university-courses,mockups/macos/light/econ-inst-course.svg
+econ-inst-edit,Edit course details,10 · Institution courses and moderation,institution,university,Courses,econ-inst-course,mockups/macos/light/econ-inst-edit.svg
+econ-inst-edit-saved,Course details saved,10 · Institution courses and moderation,institution,university,Courses,,mockups/macos/light/econ-inst-edit-saved.svg
+econ-inst-moderator,Moderator settings,10 · Institution courses and moderation,institution,university,Courses,econ-inst-course,mockups/macos/light/econ-inst-moderator.svg
+econ-inst-moderator-assignment,Review moderator assignment,10 · Institution courses and moderation,institution,university,Courses,econ-inst-moderator,mockups/macos/light/econ-inst-moderator-assignment.svg
+econ-inst-moderator-assigned,Moderator assignment saved,10 · Institution courses and moderation,institution,university,Courses,,mockups/macos/light/econ-inst-moderator-assigned.svg
+econ-inst-moderator-preview,Preview student contact view,10 · Institution courses and moderation,institution,university,Courses,econ-inst-moderator,mockups/macos/light/econ-inst-moderator-preview.svg
+econ-inst-moderator-saved,Moderator contact settings saved,10 · Institution courses and moderation,institution,university,Courses,,mockups/macos/light/econ-inst-moderator-saved.svg
+econ-inst-materials,Manage course materials,11 · Institution resources and queue,institution,university,Courses,econ-inst-course,mockups/macos/light/econ-inst-materials.svg
+econ-inst-source-detail,Course source details,11 · Institution resources and queue,institution,university,Courses,econ-inst-materials,mockups/macos/light/econ-inst-source-detail.svg
+econ-inst-source-remove,Remove course source?,11 · Institution resources and queue,institution,university,Courses,econ-inst-source-detail,mockups/macos/light/econ-inst-source-remove.svg
+econ-inst-source-removed,Source removed,11 · Institution resources and queue,institution,university,Courses,,mockups/macos/light/econ-inst-source-removed.svg
+econ-inst-source-add,Add course material,11 · Institution resources and queue,institution,university,Courses,econ-inst-materials,mockups/macos/light/econ-inst-source-add.svg
+econ-inst-source-review,Review source import,11 · Institution resources and queue,institution,university,Courses,econ-inst-source-add,mockups/macos/light/econ-inst-source-review.svg
+econ-inst-source-publish,Publish course source?,11 · Institution resources and queue,institution,university,Courses,econ-inst-source-review,mockups/macos/light/econ-inst-source-publish.svg
+econ-inst-source-published,Course material published,11 · Institution resources and queue,institution,university,Courses,,mockups/macos/light/econ-inst-source-published.svg
+econ-inst-topics,Course topic map,11 · Institution resources and queue,institution,university,Courses,econ-inst-course,mockups/macos/light/econ-inst-topics.svg
+econ-inst-topics-edit,Edit course topic map,11 · Institution resources and queue,institution,university,Courses,econ-inst-topics,mockups/macos/light/econ-inst-topics-edit.svg
+econ-inst-topics-saved,Topic map saved,11 · Institution resources and queue,institution,university,Courses,,mockups/macos/light/econ-inst-topics-saved.svg
+econ-inst-resource-review,Review submitted resource,11 · Institution resources and queue,institution,university,Review queue,inst-university-queue,mockups/macos/light/econ-inst-resource-review.svg
+econ-inst-resource-approve,Approve shared resource?,11 · Institution resources and queue,institution,university,Review queue,econ-inst-resource-review,mockups/macos/light/econ-inst-resource-approve.svg
+econ-inst-resource-approved,Resource approved,11 · Institution resources and queue,institution,university,Review queue,,mockups/macos/light/econ-inst-resource-approved.svg
+econ-inst-resource-decline,Decline shared resource,11 · Institution resources and queue,institution,university,Review queue,econ-inst-resource-review,mockups/macos/light/econ-inst-resource-decline.svg
+econ-inst-resource-declined,Resource not approved,11 · Institution resources and queue,institution,university,Review queue,,mockups/macos/light/econ-inst-resource-declined.svg
+econ-inst-invite,Invite students,10 · Institution courses and moderation,institution,university,Courses,econ-inst-course,mockups/macos/light/econ-inst-invite.svg
+econ-inst-invite-review,Review student invitation,10 · Institution courses and moderation,institution,university,Courses,econ-inst-invite,mockups/macos/light/econ-inst-invite-review.svg
+econ-inst-invite-sent,Invitation sent,10 · Institution courses and moderation,institution,university,Courses,,mockups/macos/light/econ-inst-invite-sent.svg
+econ-inst-readiness,Unit readiness,12 · Institutional readiness and governance,institution,university,Readiness,inst-university-readiness,mockups/macos/light/econ-inst-readiness.svg
+econ-inst-consent-blocked,Individual readiness unavailable,12 · Institutional readiness and governance,institution,university,Readiness,econ-inst-readiness,mockups/macos/light/econ-inst-consent-blocked.svg
+econ-inst-handover,Review Guild handover,12 · Institutional readiness and governance,institution,university,Courses,econ-inst-course,mockups/macos/light/econ-inst-handover.svg
+econ-inst-handover-review,Confirm course resource handover,12 · Institutional readiness and governance,institution,university,Courses,econ-inst-handover,mockups/macos/light/econ-inst-handover-review.svg
+econ-inst-handover-saved,Handover review saved,12 · Institutional readiness and governance,institution,university,Courses,,mockups/macos/light/econ-inst-handover-saved.svg
+section-menu,Tutor sections,13 · Navigation and responsive states,student,school,Overview,,mockups/macos/light/section-menu.svg
+nav-drawer,AOS navigation,13 · Navigation and responsive states,student,school,Overview,,mockups/macos/light/nav-drawer.svg
+section-menu-university,Tutor sections,13 · Navigation and responsive states,student,university,Overview,,mockups/macos/light/section-menu-university.svg
+nav-drawer-university,AOS navigation,13 · Navigation and responsive states,student,university,Overview,,mockups/macos/light/nav-drawer-university.svg
+section-menu-personal,Tutor sections,13 · Navigation and responsive states,student,personal,Overview,,mockups/macos/light/section-menu-personal.svg
+nav-drawer-personal,AOS navigation,13 · Navigation and responsive states,student,personal,Overview,,mockups/macos/light/nav-drawer-personal.svg
+inst-school-section-menu,Institution sections,13 · Navigation and responsive states,institution,school,Courses,,mockups/macos/light/inst-school-section-menu.svg
+inst-school-nav-drawer,AOS navigation,13 · Navigation and responsive states,institution,school,Courses,,mockups/macos/light/inst-school-nav-drawer.svg
+inst-university-section-menu,Institution sections,13 · Navigation and responsive states,institution,university,Courses,,mockups/macos/light/inst-university-section-menu.svg
+inst-university-nav-drawer,AOS navigation,13 · Navigation and responsive states,institution,university,Courses,,mockups/macos/light/inst-university-nav-drawer.svg
+bio-topic-question-1,Practice · Genetics,05 · Practice and exams,student,school,Practice,bio-topic-practice-1,mockups/macos/light/bio-topic-question-1.svg
+bio-topic-feedback-1,Review practice working,05 · Practice and exams,student,school,Practice,bio-topic-question-1,mockups/macos/light/bio-topic-feedback-1.svg
+bio-topic-question-2,Practice · Ecology,05 · Practice and exams,student,school,Practice,bio-topic-practice-2,mockups/macos/light/bio-topic-question-2.svg
+bio-topic-feedback-2,Review practice working,05 · Practice and exams,student,school,Practice,bio-topic-question-2,mockups/macos/light/bio-topic-feedback-2.svg
+bio-topic-question-3,Practice · Evolution,05 · Practice and exams,student,school,Practice,bio-topic-practice-3,mockups/macos/light/bio-topic-question-3.svg
+bio-topic-feedback-3,Review practice working,05 · Practice and exams,student,school,Practice,bio-topic-question-3,mockups/macos/light/bio-topic-feedback-3.svg
+maths-topic-question-1,Practice · Functions,05 · Practice and exams,student,school,Practice,maths-topic-practice-1,mockups/macos/light/maths-topic-question-1.svg
+maths-topic-feedback-1,Review practice working,05 · Practice and exams,student,school,Practice,maths-topic-question-1,mockups/macos/light/maths-topic-feedback-1.svg
+maths-topic-question-2,Practice · Calculus,05 · Practice and exams,student,school,Practice,maths-topic-practice-2,mockups/macos/light/maths-topic-question-2.svg
+maths-topic-feedback-2,Review practice working,05 · Practice and exams,student,school,Practice,maths-topic-question-2,mockups/macos/light/maths-topic-feedback-2.svg
+eng-topic-question-1,Practice · Argument analysis,05 · Practice and exams,student,school,Practice,eng-topic-practice-1,mockups/macos/light/eng-topic-question-1.svg
+eng-topic-feedback-1,Review practice working,05 · Practice and exams,student,school,Practice,eng-topic-question-1,mockups/macos/light/eng-topic-feedback-1.svg
+eng-topic-question-2,Practice · Writing structure,05 · Practice and exams,student,school,Practice,eng-topic-practice-2,mockups/macos/light/eng-topic-question-2.svg
+eng-topic-feedback-2,Review practice working,05 · Practice and exams,student,school,Practice,eng-topic-question-2,mockups/macos/light/eng-topic-feedback-2.svg
+cs-topic-question-1,Practice · Functions,05 · Practice and exams,student,university,Practice,cs-topic-practice-1,mockups/macos/light/cs-topic-question-1.svg
+cs-topic-feedback-1,Review practice working,05 · Practice and exams,student,university,Practice,cs-topic-question-1,mockups/macos/light/cs-topic-feedback-1.svg
+cs-topic-question-2,Practice · Data types,05 · Practice and exams,student,university,Practice,cs-topic-practice-2,mockups/macos/light/cs-topic-question-2.svg
+cs-topic-feedback-2,Review practice working,05 · Practice and exams,student,university,Practice,cs-topic-question-2,mockups/macos/light/cs-topic-feedback-2.svg
+econ-topic-question-1,Practice · Elasticity,05 · Practice and exams,student,university,Practice,econ-topic-practice-1,mockups/macos/light/econ-topic-question-1.svg
+econ-topic-feedback-1,Review practice working,05 · Practice and exams,student,university,Practice,econ-topic-question-1,mockups/macos/light/econ-topic-feedback-1.svg
+econ-topic-question-2,Practice · Market equilibrium,05 · Practice and exams,student,university,Practice,econ-topic-practice-2,mockups/macos/light/econ-topic-question-2.svg
+econ-topic-feedback-2,Review practice working,05 · Practice and exams,student,university,Practice,econ-topic-question-2,mockups/macos/light/econ-topic-feedback-2.svg
+personal-topic-question-1,Practice · Sampling,05 · Practice and exams,student,personal,Practice,personal-topic-practice-1,mockups/macos/light/personal-topic-question-1.svg
+personal-topic-feedback-1,Review practice working,05 · Practice and exams,student,personal,Practice,personal-topic-question-1,mockups/macos/light/personal-topic-feedback-1.svg
+tutor-access-locked,Tutor access is not enabled,09 · Eligibility and guardian approval,student,school,Courses,,mockups/macos/light/tutor-access-locked.svg
+guardian-confirmed,Tutor access approved,09 · Eligibility and guardian approval,guardian,school,Courses,,mockups/macos/light/guardian-confirmed.svg
+guardian-refused,Tutor access declined,09 · Eligibility and guardian approval,guardian,school,Courses,,mockups/macos/light/guardian-refused.svg
+bio-question-guided,Practice session,05 · Practice and exams,student,school,Practice,bio-practice-setup,mockups/macos/light/bio-question-guided.svg
+maths-question-guided,Practice session,05 · Practice and exams,student,school,Practice,maths-practice-setup,mockups/macos/light/maths-question-guided.svg
+eng-question-guided,Practice session,05 · Practice and exams,student,school,Practice,eng-practice-setup,mockups/macos/light/eng-question-guided.svg
+cs-question-guided,Practice session,05 · Practice and exams,student,university,Practice,cs-practice-setup,mockups/macos/light/cs-question-guided.svg
+econ-question-guided,Practice session,05 · Practice and exams,student,university,Practice,econ-practice-setup,mockups/macos/light/econ-question-guided.svg
+personal-question-guided,Practice session,05 · Practice and exams,student,personal,Practice,personal-practice-setup,mockups/macos/light/personal-question-guided.svg
+add-course-university,Add course,03 · Enrolment and course setup,student,university,Courses,courses,mockups/macos/light/add-course-university.svg
+find-courses-university,Find courses,03 · Enrolment and course setup,student,university,Courses,add-course,mockups/macos/light/find-courses-university.svg
+find-results-university,Find courses,03 · Enrolment and course setup,student,university,Courses,find-courses,mockups/macos/light/find-results-university.svg
+join-code-university,Join a course,03 · Enrolment and course setup,student,university,Courses,add-course,mockups/macos/light/join-code-university.svg
+join-invalid-university,Invitation not recognised,03 · Enrolment and course setup,student,university,Courses,join-code,mockups/macos/light/join-invalid-university.svg
+join-review-university,Review course invitation,03 · Enrolment and course setup,student,university,Courses,join-code,mockups/macos/light/join-review-university.svg
+age-check-university,Confirm student eligibility,09 · Eligibility and guardian approval,student,university,Courses,join-review,mockups/macos/light/age-check-university.svg
+age-ineligible-university,Tutor is not available yet,09 · Eligibility and guardian approval,student,university,Courses,,mockups/macos/light/age-ineligible-university.svg
+guardian-request-university,Request guardian approval,09 · Eligibility and guardian approval,student,university,Courses,age-check,mockups/macos/light/guardian-request-university.svg
+guardian-pending-university,Waiting for guardian approval,09 · Eligibility and guardian approval,student,university,Courses,,mockups/macos/light/guardian-pending-university.svg
+guardian-cancel-university,Cancel approval request,09 · Eligibility and guardian approval,student,university,Courses,guardian-pending,mockups/macos/light/guardian-cancel-university.svg
+guardian-cancelled-university,Approval request cancelled,09 · Eligibility and guardian approval,student,university,Courses,,mockups/macos/light/guardian-cancelled-university.svg
+guardian-review-university,Review Tutor access,09 · Eligibility and guardian approval,guardian,university,Courses,,mockups/macos/light/guardian-review-university.svg
+guardian-confirmed-university,Tutor access approved,09 · Eligibility and guardian approval,guardian,university,Courses,,mockups/macos/light/guardian-confirmed-university.svg
+guardian-refused-university,Tutor access declined,09 · Eligibility and guardian approval,guardian,university,Courses,,mockups/macos/light/guardian-refused-university.svg
+guardian-approved-university,Guardian approval confirmed,09 · Eligibility and guardian approval,student,university,Courses,,mockups/macos/light/guardian-approved-university.svg
+guardian-declined-university,Guardian approval declined,09 · Eligibility and guardian approval,student,university,Courses,,mockups/macos/light/guardian-declined-university.svg
+tutor-access-locked-university,Tutor access is not enabled,09 · Eligibility and guardian approval,student,university,Courses,,mockups/macos/light/tutor-access-locked-university.svg
+join-confirm-university,Confirm course enrolment,03 · Enrolment and course setup,student,university,Courses,join-review,mockups/macos/light/join-confirm-university.svg
+join-success-university,Course joined,03 · Enrolment and course setup,student,university,Courses,,mockups/macos/light/join-success-university.svg
+readiness-method-university,How readiness works,06 · Readiness and evidence,student,university,Readiness,readiness,mockups/macos/light/readiness-method-university.svg
+privacy-university,Study privacy and sharing,08 · Study record and Career DNA,student,university,Study record,record,mockups/macos/light/privacy-university.svg
+consent-review-university,Review readiness sharing,08 · Study record and Career DNA,student,university,Study record,privacy,mockups/macos/light/consent-review-university.svg
+consent-selected-university,Confirm readiness sharing,08 · Study record and Career DNA,student,university,Study record,consent-review,mockups/macos/light/consent-selected-university.svg
+consent-private-university,Study record remains private,08 · Study record and Career DNA,student,university,Study record,,mockups/macos/light/consent-private-university.svg
+consent-granted-university,Readiness sharing · proposed outcome,08 · Study record and Career DNA,student,university,Study record,,mockups/macos/light/consent-granted-university.svg
+consent-withdraw-university,Withdraw readiness sharing?,08 · Study record and Career DNA,student,university,Study record,consent-granted,mockups/macos/light/consent-withdraw-university.svg
+career-review-university,Review Career DNA,08 · Study record and Career DNA,student,university,Study record,record,mockups/macos/light/career-review-university.svg
+career-confirm-university,Confirm Career DNA update,08 · Study record and Career DNA,student,university,Study record,career-review,mockups/macos/light/career-confirm-university.svg
+career-saved-university,Study evidence saved to My.Career,08 · Study record and Career DNA,student,university,Study record,,mockups/macos/light/career-saved-university.svg
+record-export-university,Export study record,08 · Study record and Career DNA,student,university,Study record,record,mockups/macos/light/record-export-university.svg
+record-export-ready-university,Study record export ready,08 · Study record and Career DNA,student,university,Study record,,mockups/macos/light/record-export-ready-university.svg
+readiness-method-personal,How readiness works,06 · Readiness and evidence,student,personal,Readiness,readiness,mockups/macos/light/readiness-method-personal.svg
+privacy-personal,Study privacy and sharing,08 · Study record and Career DNA,student,personal,Study record,record,mockups/macos/light/privacy-personal.svg
+career-review-personal,Review Career DNA,08 · Study record and Career DNA,student,personal,Study record,record,mockups/macos/light/career-review-personal.svg
+career-confirm-personal,Confirm Career DNA update,08 · Study record and Career DNA,student,personal,Study record,career-review,mockups/macos/light/career-confirm-personal.svg
+career-saved-personal,Study evidence saved to My.Career,08 · Study record and Career DNA,student,personal,Study record,,mockups/macos/light/career-saved-personal.svg
+record-export-personal,Export study record,08 · Study record and Career DNA,student,personal,Study record,record,mockups/macos/light/record-export-personal.svg
+record-export-ready-personal,Study record export ready,08 · Study record and Career DNA,student,personal,Study record,,mockups/macos/light/record-export-ready-personal.svg

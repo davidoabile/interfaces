@@ -1,0 +1,66 @@
+{
+  "recurringStates": 1102,
+  "recurringSVGs": 15428,
+  "linksChecked": 163104,
+  "interactiveControlsChecked": 125720,
+  "reachability": {
+    "macos/light": {
+      "reachable": 1102,
+      "total": 1102
+    },
+    "macos/dark": {
+      "reachable": 1102,
+      "total": 1102
+    },
+    "web/light": {
+      "reachable": 1102,
+      "total": 1102
+    },
+    "web/dark": {
+      "reachable": 1102,
+      "total": 1102
+    },
+    "web-phone/light": {
+      "reachable": 1102,
+      "total": 1102
+    },
+    "web-phone/dark": {
+      "reachable": 1102,
+      "total": 1102
+    },
+    "ios/light": {
+      "reachable": 1102,
+      "total": 1102
+    },
+    "ios/dark": {
+      "reachable": 1102,
+      "total": 1102
+    },
+    "ipad/light": {
+      "reachable": 1102,
+      "total": 1102
+    },
+    "ipad/dark": {
+      "reachable": 1102,
+      "total": 1102
+    },
+    "android/light": {
+      "reachable": 1102,
+      "total": 1102
+    },
+    "android/dark": {
+      "reachable": 1102,
+      "total": 1102
+    },
+    "android-tablet/light": {
+      "reachable": 1102,
+      "total": 1102
+    },
+    "android-tablet/dark": {
+      "reachable": 1102,
+      "total": 1102
+    }
+  },
+  "errors": [],
+  "nativeChrome": "OS window controls and read-only illustrative fields excluded from app-link test"
+}

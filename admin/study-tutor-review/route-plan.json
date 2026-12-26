@@ -1,0 +1,115 @@
+{
+  "approval": "First macOS study tutor sample awaiting approval (drafting approved by the Executive Sponsor, 30 Nov 2026)",
+  "routes": [
+    {
+      "label": "New conversation",
+      "route": "app-aos-01",
+      "href": "../global-mockups/macos/aos-01.svg"
+    },
+    {
+      "label": "Search conversations",
+      "route": "app-search",
+      "href": "../global-mockups/macos/search.svg"
+    },
+    {
+      "label": "Discover",
+      "route": "app-discover",
+      "href": "../global-mockups/macos/discover.svg"
+    },
+    {
+      "label": "Projects",
+      "route": "app-projects",
+      "href": "../global-mockups/macos/projects.svg"
+    },
+    {
+      "label": "Settings",
+      "route": "settings",
+      "href": "../settings-mockups/macos/light/settings-general.svg"
+    },
+    {
+      "label": "‹  My Personas",
+      "route": "back-personas",
+      "href": "../persona-management/macos/light/persona-home.svg"
+    },
+    {
+      "label": "Equilibrium: 84% Ready. Open topic",
+      "route": "study-topic-equilibrium",
+      "href": null
+    },
+    {
+      "label": "Acids and bases: 76% Ready. Open topic",
+      "route": "study-topic-acids-and-bases",
+      "href": null
+    },
+    {
+      "label": "Redox: 61% Practising. Open topic",
+      "route": "study-topic-redox",
+      "href": null
+    },
+    {
+      "label": "Organic reactions: 38% Needs work. Open topic",
+      "route": "study-topic-organic-reactions",
+      "href": null
+    },
+    {
+      "label": "Analytical techniques: 55% Practising. Open topic",
+      "route": "study-topic-analytical-techniques",
+      "href": null
+    },
+    {
+      "label": "Choose a different topic",
+      "route": "study-choose-topic",
+      "href": null
+    },
+    {
+      "label": "Start practice",
+      "route": "study-start-practice",
+      "href": null
+    },
+    {
+      "label": "Add material",
+      "route": "study-add-material",
+      "href": "../persona-management/macos/light/persona-media-learning-library.svg"
+    },
+    {
+      "label": "View Year 12 Chemistry study guide",
+      "route": "study-view-material-0",
+      "href": null
+    },
+    {
+      "label": "View Teacher notes, Terms 3 and 4",
+      "route": "study-view-material-1",
+      "href": null
+    },
+    {
+      "label": "Open media library",
+      "route": "study-media-library",
+      "href": "../persona-management/macos/light/persona-media-learning-library.svg"
+    },
+    {
+      "label": "Sunday 29 Nov, Redox, 7 of 10. Open session",
+      "route": "study-session-0",
+      "href": null
+    },
+    {
+      "label": "Friday 27 Nov, Organic reactions, 4 of 10. Open session",
+      "route": "study-session-1",
+      "href": null
+    },
+    {
+      "label": "Wednesday 25 Nov, Equilibrium, 9 of 10. Open session",
+      "route": "study-session-2",
+      "href": null
+    },
+    {
+      "label": "Add attachment",
+      "route": "composer-attach",
+      "href": null
+    },
+    {
+      "label": "Talk to Sigmar",
+      "route": "composer-talk",
+      "href": null
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "screens": 1102,
+  "totalSVGs": 15428,
+  "platformCounts": {
+    "macos": 2204,
+    "web": 2204,
+    "web-phone": 2204,
+    "ios": 2204,
+    "ipad": 2204,
+    "android": 2204,
+    "android-tablet": 2204
+  },
+  "errors": [],
+  "warnings": [],
+  "checks": [
+    "XML",
+    "embedded fonts",
+    "all SVG review links",
+    "text within canvas using Satoshi glyph metrics",
+    "voice and attachment controls",
+    "OTP/PIN digit counts",
+    "upload limits",
+    "consent gates",
+    "payment activation and failed publication",
+    "navigation order"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "screens": 302,
+  "svgs": 1208,
+  "review_links": 26004,
+  "visible_controls_verified": 5112,
+  "read_only_search_examples": 8,
+  "existing_design_links": 80,
+  "explicit_theme_choices": 4,
+  "canonical_admin_menu_checks": 1208,
+  "dead_controls": [],
+  "text_bounds_errors": [],
+  "same_baseline_text_collisions": [],
+  "result": "passed"
+}

@@ -1,0 +1,70 @@
+{
+  "approval": "First macOS Usage sample approved 28 Nov 2026; linked suite in ../usage-mockups",
+  "routes": [
+    {
+      "label": "New conversation",
+      "route": "app-aos-01",
+      "href": "../global-mockups/macos/aos-01.svg"
+    },
+    {
+      "label": "Search conversations",
+      "route": "app-search",
+      "href": "../global-mockups/macos/search.svg"
+    },
+    {
+      "label": "Discover",
+      "route": "app-discover",
+      "href": "../global-mockups/macos/discover.svg"
+    },
+    {
+      "label": "Projects",
+      "route": "app-projects",
+      "href": "../global-mockups/macos/projects.svg"
+    },
+    {
+      "label": "Settings",
+      "route": "settings",
+      "href": "../settings-mockups/macos/light/settings-general.svg"
+    },
+    {
+      "label": "\u2039  Settings",
+      "route": "back-settings",
+      "href": "../settings-mockups/macos/light/settings-general.svg"
+    },
+    {
+      "label": "View credit options",
+      "route": "scroll-to-credits",
+      "href": "#usage-credits"
+    },
+    {
+      "label": "Choose allowance period",
+      "route": "usage-period",
+      "href": null
+    },
+    {
+      "label": "Buy credits",
+      "route": "usage-buy-credits",
+      "href": null
+    },
+    {
+      "label": "Use usage credits",
+      "route": "usage-credit-consent",
+      "href": null
+    },
+    {
+      "label": "Manage limit",
+      "route": "usage-spend-limit",
+      "href": null
+    },
+    {
+      "label": "Auto-reload: Off",
+      "route": "usage-auto-reload",
+      "href": null
+    },
+    {
+      "label": "View own-AI usage",
+      "route": "own-ai-usage",
+      "href": "../own-ai-mockups/macos/light/own-ai-usage.svg"
+    }
+  ]
+}

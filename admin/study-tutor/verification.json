@@ -1,0 +1,39 @@
+{
+  "screen_states": 750,
+  "layouts": [
+    "macos",
+    "desktop-web",
+    "narrow-web",
+    "iphone",
+    "ipad",
+    "android",
+    "android-tablet"
+  ],
+  "themes": [
+    "light",
+    "charcoal"
+  ],
+  "mockup_count": 10500,
+  "index_count": 14,
+  "svg_count": 10514,
+  "link_count": 65884,
+  "broken_links": [],
+  "card_bounds": [],
+  "text_bounds": [],
+  "counts": {
+    "macos/light": 750,
+    "macos/charcoal": 750,
+    "desktop-web/light": 750,
+    "desktop-web/charcoal": 750,
+    "narrow-web/light": 750,
+    "narrow-web/charcoal": 750,
+    "iphone/light": 750,
+    "iphone/charcoal": 750,
+    "ipad/light": 750,
+    "ipad/charcoal": 750,
+    "android/light": 750,
+    "android/charcoal": 750,
+    "android-tablet/light": 750,
+    "android-tablet/charcoal": 750
+  }
+}

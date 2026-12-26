@@ -1,0 +1,66 @@
+{
+  "usageStates": 132,
+  "usageSVGs": 1848,
+  "linksChecked": 11096,
+  "interactiveControlsChecked": 6504,
+  "reachability": {
+    "macos/light": {
+      "reachable": 132,
+      "total": 132
+    },
+    "macos/dark": {
+      "reachable": 132,
+      "total": 132
+    },
+    "web/light": {
+      "reachable": 132,
+      "total": 132
+    },
+    "web/dark": {
+      "reachable": 132,
+      "total": 132
+    },
+    "web-phone/light": {
+      "reachable": 132,
+      "total": 132
+    },
+    "web-phone/dark": {
+      "reachable": 132,
+      "total": 132
+    },
+    "ios/light": {
+      "reachable": 132,
+      "total": 132
+    },
+    "ios/dark": {
+      "reachable": 132,
+      "total": 132
+    },
+    "ipad/light": {
+      "reachable": 132,
+      "total": 132
+    },
+    "ipad/dark": {
+      "reachable": 132,
+      "total": 132
+    },
+    "android/light": {
+      "reachable": 132,
+      "total": 132
+    },
+    "android/dark": {
+      "reachable": 132,
+      "total": 132
+    },
+    "android-tablet/light": {
+      "reachable": 132,
+      "total": 132
+    },
+    "android-tablet/dark": {
+      "reachable": 132,
+      "total": 132
+    }
+  },
+  "errors": [],
+  "nativeChrome": "OS window controls and read-only illustrative fields excluded from app-link test"
+}

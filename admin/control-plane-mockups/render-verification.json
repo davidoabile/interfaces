@@ -1,0 +1,5 @@
+{
+  "svgs": 660,
+  "result": "passed",
+  "method": "Every SVG rasterised to a 400 px wide in-memory PNG; no raster files exported."
+}

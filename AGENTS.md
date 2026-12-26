@@ -35,3 +35,9 @@ The own-AI macOS first sample is approved. Current linked source: `admin/own-ai-
 Persona management now includes the requested media library, uploads and previews: see requirements section 26 and `admin/persona-management/MEDIA_NOTES.md`. Keep the visible wizard/media shortcuts and specific alert messages. Never restore generic per-tone headings or a preselected-file list as the upload screen. Current Persona inventory is 676 states / 9,464 SVGs. All media and wizard links stay in their Persona/platform/theme.
 
 The approved Flow view/editor and complete supplied source inventory are in `admin/flows-mockups/`, linked from the global gallery. See requirements section 29. The user approved completion across both themes and seven layouts; preserve the separate Flutter designer and scoped agreement/replay identities.
+
+The approved single-scroll AOS Usage screen and linked consent, credit, spending-limit, reload and recovery states are in `admin/usage-mockups/`. See requirements section 31. Keep provider billing separate; visual approval does not establish actual prices, quotas or payment policy.
+
+The approved recurring-task M1–M7 suite is in `admin/recurring-tasks/`, following requirements section 33. Preserve the once-only question, explicit final save, stop consequence and separation between a recurring definition and member to-dos. No internal scheduling vocabulary appears in member copy. The supplied example date is corrected to Monday 7 December for 2026.
+
+The current Tasks/Recurring/Calendar revision is `admin/task-workspace/`, with research in `admin/task-calendar-enterprise-review/`. For this batch the user explicitly overrode another single-screen preview pause; audit the whole authorised set. Earlier `admin/recurring-tasks/` exports remain historical. See requirements section 34.

@@ -1,0 +1,28 @@
+{
+  "title": "Terms of service",
+  "documents": [
+    "Terms of service",
+    "Privacy policy",
+    "Acceptable use policy",
+    "Licence agreement",
+    "Payment terms"
+  ],
+  "sections": [
+    {
+      "title": "1. About these terms",
+      "body": "[Insert approved introductory clauses, contracting entity and the scope of this document.]"
+    },
+    {
+      "title": "2. Using Sigmar",
+      "body": "[Insert approved eligibility, account responsibilities and permitted use clauses.]"
+    },
+    {
+      "title": "3. Your information",
+      "body": "[Insert approved data and confidentiality clauses, with references to related legal documents.]"
+    },
+    {
+      "title": "4. Changes and contact",
+      "body": "[Insert approved amendment, notice and contact provisions.]"
+    }
+  ]
+}

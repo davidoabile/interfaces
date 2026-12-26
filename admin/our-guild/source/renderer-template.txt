@@ -1,0 +1,372 @@
+from pathlib import Path
+from dataclasses import dataclass, field
+from xml.sax.saxutils import escape
+from copy import deepcopy
+import re, csv, json, zipfile, math, os
+from functools import lru_cache
+from lxml import etree as ET
+from PIL import ImageFont
+
+ROOT=Path(__file__).resolve().parent
+OLD=Path(__file__).resolve().parent/'source'/'brand-reference.xml'
+NS='http://www.w3.org/2000/svg'
+old=ET.parse(str(OLD)).getroot()[0]
+logo_paths=[(p.get('d'),p.get('fill')) for p in old[8] if p.get('d')]
+assert len(logo_paths)==7, len(logo_paths)
+SATOSHI_DIR='/Users/doabile/workspace/hedgetech/workers/sigmar-aos-site/public/fonts/satoshi/'
+LATO=SATOSHI_DIR+'Satoshi-Regular.otf'
+MED=SATOSHI_DIR+'Satoshi-Medium.otf'
+_FONTS=json.loads((Path(__file__).resolve().parent/'source'/'fonts.json').read_text())
+FONT_CSS=''.join(f"@font-face{{font-family:Satoshi;font-weight:{500 if n=='Medium' else 400};src:url(data:font/woff;base64,{_FONTS[n]}) format('woff');}}" for n in ('Regular','Medium'))
+fonts={}
+@lru_cache(maxsize=100000)
+def measure(s,sz=15,weight=400):
+    k=(sz,weight)
+    if k not in fonts: fonts[k]=ImageFont.truetype(MED if weight>=500 else LATO,sz)
+    return fonts[k].getlength(s)
+def esc(s): return escape(str(s),{'"':'&quot;'})
+
+@lru_cache(maxsize=100000)
+def wrap(s,w,sz=15,weight=400):
+    lines=[]
+    for p in str(s).split('\n'):
+        words=p.split(); line=''
+        for word in words:
+            trial=(line+' '+word).strip()
+            if measure(trial,sz,weight)<=w or not line: line=trial
+            else: lines.append(line);line=word
+        lines.append(line)
+    return lines or ['']
+
+THEMES={
+'light':dict(canvas='#F8F9FB',side='#F0F2F5',chrome='#F4F5F7',panel='#FFFFFF',raised='#FFFFFF',selected='#E4E8EF',heading='#202630',body='#424C5B',muted='#5B6573',border='#DCE1E8',essential='#8C96A5',accent='#98450F',icon='#78543E',action='#202630',action_text='#FFFFFF',voice='#E87832',voice_text='#1F1A16',logo='#000000',info='#315477',infobg='#EEF4FB',infoborder='#718AA5',success='#326146',successbg='#EDF6EF',successborder='#5B8768',warning='#785417',warningbg='#FFF6E3',warningborder='#AA7E24',danger='#9C3434',dangerbg='#FCEEEE',dangerborder='#B85E5E'),
+'charcoal':dict(canvas='#201C18',side='#171411',chrome='#171411',panel='#2B2520',raised='#332D27',selected='#3B2B20',heading='#E8DCCB',body='#BFB5A9',muted='#A69B8E',border='#494037',essential='#918171',accent='#F08D4C',icon='#F08D4C',action='#E87832',action_text='#201C18',voice='#E87832',voice_text='#201C18',logo='#FFFFFF',info='#B8CADB',infobg='#242C33',infoborder='#7E93A4',success='#A4CFB0',successbg='#213026',successborder='#6E9A79',warning='#E8C67E',warningbg='#352C1E',warningborder='#A68A4D',danger='#F0B4AA',dangerbg='#38221F',dangerborder='#BC7568')}
+PLATFORMS={'macos':(1440,1000,'mac'),'desktop-web':(1440,960,'web'),'narrow-web':(430,932,'web'),'iphone':(393,852,'ios'),'ipad':(834,1194,'ios'),'android':(412,915,'android'),'android-tablet':(800,1280,'android')}
+TAB_ITEMS=[('Overview','overview'),('Courses','courses'),('Practice','practice'),('Readiness','readiness'),('Study Guilds','guilds'),('Study record','record')]
+ICONS={'menu':'M4 6h16M4 12h16M4 18h16','plus':'M12 4v16M4 12h16','search':'M15 15l6 6M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z','grid':'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z','folder':'M3 5h7l3 3h8v12H3z','chevron':'m9 5 7 7-7 7','down':'m6 9 6 6 6-6','back':'m14 6-6 6 6 6','book':'M4 4h6q2 0 2 3v14q0-3-3-3H4zM20 4h-6q-2 0-2 3v14q0-3 3-3h5z','person':'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21v-2q0-5 8-5t8 5v2','mail':'M3 5h18v14H3zM3 5l9 7 9-7','phone':'M5 3h4l2 5-3 2q2 5 6 7l2-3 5 2v4q-1 2-5 1C8 19 3 12 3 6q0-2 2-3z','file':'M5 3h9l5 5v13H5zM14 3v5h5M8 13h8M8 17h8','clock':'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l4 2','chart':'M4 20h16M6 16v-5M12 16V5M18 16V8','check':'M4 12l5 5L20 6','alert':'M12 3 2 21h20zM12 9v5M12 17v1','info':'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 11v6M12 7v1','close':'M6 6l12 12M18 6 6 18','lock':'M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4','mic':'M9 3h6v11H9zM5 10v3a7 7 0 0 0 14 0v-3M12 20v3M8 23h8','attach':'m8 13 7-8a3 3 0 0 1 4 4L9 20a5 5 0 0 1-7-7L13 2','send':'M3 11l18-8-8 18-2-8zM11 13 21 3','users':'M9 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20v-3q0-5 6-5t6 5v3M17 5q5 0 4 5M17 13q5 0 5 6','shield':'M12 3 3 7v5q0 6 9 10 9-4 9-10V7zM8 12l3 3 5-6','calendar':'M3 5h18v16H3zM7 2v6M17 2v6M3 10h18','filter':'M4 5h16M7 12h10M10 19h4','download':'M12 3v13m-5-5 5 5 5-5M4 19v2h16v-2','eye':'M2 12q10-14 20 0-10 14-20 0zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z','pencil':'m5 19 1-5L17 3l4 4-11 11zM14 6l4 4','pause':'M8 4v16M16 4v16','refresh':'M4 11a8 8 0 1 1 2 7M4 5v6h6','external':'M13 3h8v8M21 3l-11 11M10 5H4v15h15v-6'}
+
+def button(label,target,kind='secondary',icon=None):return {'label':label,'target':target,'kind':kind,'icon':icon}
+def txt(text,role='body'):return {'type':'text','text':text,'role':role}
+def line(label,value=None,detail=None,target=None,icon=None):return {'type':'line','label':label,'value':value,'detail':detail,'target':target,'icon':icon}
+def field(label,value='',hint=None,large=False,secret=False):return {'type':'field','label':label,'value':value,'hint':hint,'large':large,'secret':secret}
+def bar(label,value,detail='',target=None):return {'type':'bar','label':label,'value':value,'detail':detail,'target':target}
+def option(label,detail='',selected=False,target=None):return {'type':'option','label':label,'detail':detail,'selected':selected,'target':target}
+def alert(title,detail,severity='info'):return {'type':'alert','title':title,'detail':detail,'severity':severity}
+def chart(points,labels):return {'type':'chart','points':points,'labels':labels}
+def diagram():return {'type':'diagram'}
+def card(title='',items=(),actions=(),*,eyebrow=None,icon=None,kind='normal'):return {'title':title,'items':list(items),'actions':list(actions),'eyebrow':eyebrow,'icon':icon,'kind':kind}
+def row(*cards,weights=None):return {'type':'row','cards':list(cards),'weights':weights}
+def heading(s,detail=None,action=None):return {'type':'heading','title':s,'detail':detail,'action':action}
+def simple(title,body,actions=(),severity=None):return card(title,[txt(body)] if not severity else [alert(title,body,severity)],actions)
+
+SCREENS={}
+@dataclass
+class Screen:
+    id:str; title:str; desc:str; tab:str; group:str; sections:list
+    actions:list=field(default_factory=list) if False else None
+    back:str=None; role:str='student'; composer:str=None; scope:str='school'; focus:bool=False
+# Python helper field() shadows dataclass field; explicit None defaults above.
+def add(id,title,desc,tab,group,sections,actions=(),back=None,role='student',composer=None,scope='school',focus=False):
+    assert id not in SCREENS,id
+    SCREENS[id]=Screen(id,title,desc,tab,group,list(sections),list(actions),back,role,composer,scope,focus)
+    return id
+
+# Fictional sample course catalogue
+# Render deterministic, editable SVG with exact supplied logo paths and real relative review links.
+ROUTES=set(); BOUNDS=[];TEXT_BOUNDS=[]
+class Canvas:
+    def __init__(self,s,platform,theme):
+        self.s=s;self.platform=platform;self.theme=theme;self.p=THEMES[theme];self.W,self.H,self.os=PLATFORMS[platform];self.wide=self.W>=1200 and not s.focus;self.compact=self.W<620;self.content=[];self.chrome=[];self.active=self.content;self.padding=24 if self.compact else 40 if not self.wide else 48;self.x=264+self.padding if self.wide else self.padding;self.cw=self.W-self.x-self.padding;self.links=[];self.maxy=0
+        if s.focus and self.W>=1000:self.x=(self.W-1060)//2 if self.W>=1140 else 40;self.cw=self.W-2*self.x
+    def emit(self,e):self.active.append(e)
+    def rect(self,x,y,w,h,fill,stroke='none',rx=0,sw=1,**extra):
+        self.emit(f'<rect x="{x:.2f}" y="{y:.2f}" width="{w:.2f}" height="{h:.2f}" rx="{rx}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"'+''.join(f' {k.replace("_","-")}="{esc(v)}"' for k,v in extra.items())+'/>')
+    def rule(self,x,y,w,color=None):self.emit(f'<path d="M{x:.2f} {y:.2f}h{w:.2f}" stroke="{color or self.p["border"]}" stroke-width="1"/>')
+    def text(self,x,y,s,w=None,sz=15,weight=400,color=None,align='start',lh=None):
+        color=color or self.p['body'];lh=lh or math.ceil(sz*1.45); lines=wrap(s,w,sz,weight) if w is not None else str(s).split('\n');
+        for i,l in enumerate(lines):
+            self.emit(f'<text x="{x:.2f}" y="{y+i*lh+sz:.2f}" font-size="{sz}" font-weight="{weight}" fill="{color}" text-anchor="{align}">{esc(l)}</text>')
+            if w is not None and align=='start':
+                length=measure(l,sz,weight)
+                if length>w+2:TEXT_BOUNDS.append((self.s.id,self.platform,self.theme,l,round(length,1),round(w,1)))
+        return len(lines)*lh
+    def icon(self,x,y,name,size=20,color=None):
+        d=ICONS.get(name,ICONS['info']);self.emit(f'<g transform="translate({x:.2f} {y:.2f}) scale({size/24:.6f})" fill="none" stroke="{color or self.p["muted"]}" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="{d}"/></g>')
+    def logo(self,x,y,scale=.58):
+        self.emit(f'<g transform="translate({x} {y}) scale({scale})" aria-label="Sigmar">'+''.join(f'<path d="{d}" fill="{self.p["logo"] if fill in ("#000000","#000",None) else fill}"/>' for d,fill in logo_paths)+'</g>')
+    def beginlink(self,label,target):
+        target=route_target(self.s,target)
+        if not target:return False
+        if target not in SCREENS:raise KeyError((self.s.id,label,target))
+        self.links.append((label,target));ROUTES.add((self.s.id,self.platform,self.theme,label,target));self.emit(f'<a href="{target}.svg" xlink:href="{target}.svg" aria-label="{esc(label)}"><title>{esc(label)}</title>');return True
+    def endlink(self,ok):
+        if ok:self.emit('</a>')
+    def button_dims(self,a,maxw):
+        sz=14; kind=a['kind']; pad=16 if kind!='link' else 7;extra=22 if a.get('icon') else 0;bw=min(maxw,max(44,math.ceil(measure(a['label'],sz,500))+pad*2+extra));lines=wrap(a['label'],bw-2*pad-extra,sz,500);return bw,max(44,len(lines)*20+20)
+    def button(self,x,y,w,h,a):
+        p=self.p;kind=a['kind'];label=a['label'];ok=self.beginlink(label,a['target']);icon=a.get('icon');pad=16 if kind!='link' else 7
+        if kind=='primary':fill=p['action'];stroke='none';fg=p['action_text']
+        elif kind=='link':fill='none';stroke='none';fg=p['accent']
+        else:fill=p['raised'];stroke=p['essential'];fg=p['heading']
+        self.rect(x,y,w,h,fill,stroke,9)
+        x2=x+pad
+        if icon:self.icon(x2,y+(h-18)/2,icon,18,fg);x2+=22
+        lines=wrap(label,w-(x2-x)-pad,14,500);self.text(x2,y+(h-len(lines)*20)/2+1,label,w-(x2-x)-pad,14,500,fg,lh=20)
+        self.endlink(ok)
+    def actions(self,x,y,w,acts,draw=True):
+        if not acts:return 0
+        bx=x;by=y;rowh=0; gap=8
+        for a in acts:
+            bw,bh=self.button_dims(a,w)
+            if bx> x and bx+bw>x+w+0.1:by+=rowh+gap;bx=x;rowh=0
+            if draw:self.button(bx,by,bw,bh,a)
+            bx+=bw+gap;rowh=max(rowh,bh)
+        return by-y+rowh
+    def render_item(self,item,x,y,w,draw=True):
+        # Measurement and drawing use the same path; suppress output during measurement.
+        p=self.p;typ=item['type'];old=self.active
+        if not draw:self.active=[]
+        if typ=='text':
+            role=item['role'];sz={'body':15,'muted':13,'large':20,'timer':32}.get(role,15);weight=500 if role in ('large','timer') else 400;color=p['heading'] if role in ('large','timer') else p['muted'] if role=='muted' else p['body'];h=self.text(x,y,item['text'],w,sz,weight,color)+5
+        elif typ=='line':
+            icon=item.get('icon');target=item.get('target');ix=24 if icon else 0;tr=20 if target else 0;tx=x+ix;tw=w-ix-tr;ty=y+7
+            # Values on a distinct line to avoid truncating contact names/addresses on mobile.
+            label=item['label'];val=item.get('value');detail=item.get('detail');height=0
+            lines=wrap(label,tw,14,500);height+=len(lines)*20
+            if val:height+=len(wrap(str(val),tw,14,400))*20+2
+            if detail:height+=len(wrap(str(detail),tw,13,400))*19+3
+            h=max(44,height+14)
+            ok=self.beginlink(label,target) if draw else False
+            if target:self.rect(x-2,y,w+4,h-2,'none','none',7)
+            if icon:self.icon(x,ty+1,icon,18,p['icon'])
+            ty+=self.text(tx,ty,label,tw,14,500,p['accent'] if target else p['heading'],lh=20)
+            if val:ty+=2;ty+=self.text(tx,ty,str(val),tw,14,400,p['body'],lh=20)
+            if detail:ty+=3;self.text(tx,ty,detail,tw,13,400,p['muted'],lh=19)
+            if target:self.icon(x+w-17,y+(h-16)/2,'chevron',16,p['accent'])
+            self.rule(x,y+h,w);self.endlink(ok)
+        elif typ=='field':
+            labh=self.text(x,y,item['label'],w,14,500,p['heading'],lh=20);fy=y+labh+5;val=item['value'] or 'Enter '+item['label'].lower().replace(' (optional)','');sz=15
+            lines=wrap(val,w-24,sz);fh=max(96 if item.get('large') else 44,20*len(lines)+22)
+            self.rect(x,fy,w,fh,p['raised'],p['essential'],8)
+            self.text(x+12,fy+11,val,w-24,sz,400,p['body'] if item['value'] else p['muted'],lh=20)
+            h=labh+5+fh
+            if item.get('hint'):h+=6+self.text(x,y+h+6,item['hint'],w,12,400,p['muted'],lh=18)
+            h+=4
+        elif typ=='bar':
+            target=item.get('target');ok=self.beginlink(item['label'],target) if draw else False;v=item['value'];val=f'{v}%' if v is not None else 'Not assessed';vw=max(70,measure(val,13,500)+5);lw=max(80,w-vw-10);h=self.text(x,y,item['label'],lw,14,500,p['accent'] if target else p['heading'],lh=20);self.text(x+w,y,val,sz=13,weight=500,color=p['heading'] if v is not None else p['muted'],align='end');h=max(h,20)+9
+            if v is not None:self.rect(x,y+h,w,6,p['selected'],'none',3);self.rect(x,y+h,w*v/100,6,p['icon'],'none',3);h+=12
+            else:h+=2
+            if item.get('detail'):h+=self.text(x,y+h,item['detail'],w,12,400,p['muted'],lh=18)+4
+            h=max(h,52);self.endlink(ok)
+        elif typ=='option':
+            tw=w-46;lh=len(wrap(item['label'],tw,14,500))*20;dh=len(wrap(item['detail'],tw,13))*19 if item.get('detail') else 0;h=max(44,lh+dh+23)
+            ok=self.beginlink(item['label'],item.get('target')) if draw else False
+            self.rect(x,y,w,h,p['selected'] if item['selected'] else p['raised'],p['essential'] if item['selected'] else p['border'],8)
+            self.rect(x+11,y+14,17,17,p['action'] if item['selected'] else 'none',p['essential'],4)
+            if item['selected']:self.icon(x+12,y+15,'check',15,p['action_text'])
+            self.text(x+36,y+10,item['label'],w-46,14,500,p['heading'],lh=20)
+            if dh:self.text(x+36,y+11+len(wrap(item['label'],w-46,14,500))*20,item['detail'],w-46,13,400,p['muted'],lh=19)
+            # Recalculate height for actual content width.
+            h=max(44,len(wrap(item['label'],w-46,14,500))*20+len(wrap(item['detail'],w-46,13))*19+23 if item.get('detail') else len(wrap(item['label'],w-46,14,500))*20+23)
+            self.endlink(ok)
+        elif typ=='alert':
+            sev=item['severity'];tw=w-46;lh=len(wrap(item['title'],tw,14,500))*20;dh=len(wrap(item['detail'],tw,13))*19;h=lh+dh+24
+            self.rect(x,y,w,h,p[sev+'bg'],p[sev+'border'],8);self.icon(x+12,y+12,'check' if sev=='success' else 'alert' if sev in ('danger','warning') else 'info',18,p[sev]);self.text(x+38,y+9,item['title'],tw,14,500,p[sev],lh=20);self.text(x+38,y+11+lh,item['detail'],tw,13,400,p[sev],lh=19)
+        elif typ=='diagram':
+            # A visual question cue, not an answer diagram: show an undivided cell and ask the learner to reason.
+            h=110;self.rect(x,y,w,h,p['canvas'],p['border'],10);cx=x+w/2;cy=y+47
+            self.emit(f'<circle cx="{cx}" cy="{cy}" r="29" fill="none" stroke="{p["icon"]}" stroke-width="1.8"/><circle cx="{cx}" cy="{cy}" r="12" fill="none" stroke="{p["icon"]}" stroke-width="1.5"/><path d="M{cx-5} {cy-5}l10 10m0 -10l-10 10" fill="none" stroke="{p["icon"]}" stroke-width="1.5"/>');self.text(cx,y+82,'Starting cell',sz=12,color=p['muted'],align='middle')
+        elif typ=='chart':h=130
+        else:raise ValueError(typ)
+        self.active=old;return h
+    def card_height(self,ca,w):
+        pad=18 if w<400 else 22;inner=w-2*pad;y=pad
+        if ca.get('eyebrow'):y+=len(wrap(ca['eyebrow'],inner,12,500))*18+6
+        if ca['title']:
+            y+=max(22,len(wrap(ca['title'],inner-(29 if ca.get('icon') else 0),16,500))*23)+13
+        for i,it in enumerate(ca['items']):y+=self.render_item(it,0,0,inner,False)+(9 if i<len(ca['items'])-1 else 0)
+        if ca['actions']:y+=15+self.actions(0,0,inner,ca['actions'],False)
+        return y+pad
+    def draw_card(self,ca,x,y,w,h=None):
+        p=self.p;pad=18 if w<400 else 22;inner=w-2*pad;h=h or self.card_height(ca,w);self.rect(x,y,w,h,p['selected'] if ca.get('kind')=='selected' else p['panel'],p['border'],12);cx=x+pad;cy=y+pad
+        if ca.get('eyebrow'):cy+=self.text(cx,cy,ca['eyebrow'],inner,12,500,p['accent'],lh=18)+6
+        if ca['title']:
+            ix=0
+            if ca.get('icon'):self.icon(cx,cy+1,ca['icon'],20,p['icon']);ix=29
+            cy+=max(22,self.text(cx+ix,cy,ca['title'],inner-ix,16,500,p['heading'],lh=23))+13
+        for i,it in enumerate(ca['items']):cy+=self.render_item(it,cx,cy,inner,True)+(9 if i<len(ca['items'])-1 else 0)
+        if ca['actions']:cy+=15;cy+=self.actions(cx,cy,inner,ca['actions'])
+        if cy>y+h-pad+1:BOUNDS.append((self.s.id,self.platform,self.theme,'card',round(cy-y-h+pad,2)))
+    def draw_row(self,sec,y):
+        cards=sec['cards'];gap=16
+        if not cards:return y
+        # Use at most three columns, with wide-asymmetric groups only when widths remain readable.
+        if self.cw>=970:cols=min(3,len(cards))
+        elif self.cw>=660:cols=min(2,len(cards))
+        else:cols=1
+        for start in range(0,len(cards),cols):
+            chunk=cards[start:start+cols];weights=sec.get('weights') if len(chunk)==len(cards) and self.cw>=970 else None
+            if not weights or len(weights)!=len(chunk):weights=[1]*len(chunk)
+            avail=self.cw-gap*(len(chunk)-1);ws=[avail*z/sum(weights) for z in weights];hs=[self.card_height(c,w) for c,w in zip(chunk,ws)]
+            # Balanced rows on wide layouts; one-column layouts keep natural content height.
+            h=max(hs);x=self.x
+            for ca,w in zip(chunk,ws):self.draw_card(ca,x,y,w,h);x+=w+gap
+            y+=h+16
+        return y
+    def draw_heading(self,sec,y):
+        a=sec.get('action');w=self.cw;aw=0
+        if a:aw,ah=self.button_dims(a,min(160,w*.45));self.button(self.x+w-aw,y-7,aw,ah,a)
+        h=self.text(self.x,y,sec['title'],w-aw-12 if a else w,16,500,self.p['heading'],lh=23)
+        if sec.get('detail'):h+=self.text(self.x,y+h+2,sec['detail'],w-aw-12 if a else w,13,400,self.p['muted'],lh=19)+2
+        return y+max(h,35 if a else h)+10
+    def course_list(self,keys,y):
+        p=self.p;x=self.x;w=self.cw
+        if w<960:
+            # Compact list: course, moderator identity, optional work channels and readiness.
+            # Keep the course opening action above contact details, rather than below a tall card.
+            for k in keys:
+                c=COURSES[k];pad=16;inner=w-pad*2;xx=x+pad;yy=y+pad
+                op=button('Open course',cid(k,'course'),'secondary');bw,bh=self.button_dims(op,min(132,inner*.44));titlew=inner-bw-12
+                headerh=max(bh,len(wrap(c['name'],titlew,15,500))*21+len(wrap(c['code']+' · '+c['level'],titlew,12))*18+4)
+                mh=44 if c['moderator'] else 34
+                contacts=[(m,ic,c[m]) for m,ic in [('email','mail'),('phone','phone')] if c[m]]
+                contactwidths=[max(44,math.ceil(measure(v,13,500))+26) for m,ic,v in contacts]
+                inline=bool(contacts) and sum(contactwidths)+8*(len(contacts)-1)<=inner
+                contacth=(44 if inline else 44*len(contacts)) if contacts else (27 if c['moderator'] else 0)
+                h=pad+headerh+10+mh+contacth+9+48+pad
+                self.rect(x,y,w,h,p['panel'],p['border'],12)
+                ok=self.beginlink(c['name'],cid(k,'course'));th=self.text(xx,yy,c['name'],titlew,15,500,p['heading'],lh=21);self.text(xx,yy+th+3,c['code']+' · '+c['level'],titlew,12,400,p['muted'],lh=18);self.endlink(ok);self.button(x+w-pad-bw,yy,bw,bh,op)
+                yy+=headerh+10;self.rule(xx,yy,inner);yy+=1
+                if c['moderator']:
+                    ok=self.beginlink('View '+c['moderator'],cid(k,'moderator'));self.rect(xx,yy,inner,mh,'transparent');self.icon(xx,yy+11,'person',19,p['icon']);self.text(xx+26,yy+3,c['moderator'],inner-48,14,500,p['accent'],lh=20);self.text(xx+26,yy+23,c['role']+' · Course moderator',inner-48,12,400,p['muted'],lh=17);self.icon(x+w-pad-17,yy+13,'chevron',16,p['accent']);self.endlink(ok)
+                else:self.text(xx,yy+8,'Self-directed · no moderator assigned',inner,13,400,p['muted'])
+                yy+=mh
+                if contacts:
+                    bx=xx
+                    for j,(m,ic,v) in enumerate(contacts):
+                        tw=contactwidths[j] if inline else inner;ok=self.beginlink(('Email ' if m=='email' else 'Call ')+c['moderator'],cid(k,'contact-'+m));self.rect(bx,yy,tw,44,'transparent');self.icon(bx,yy+13,ic,17,p['accent']);self.text(bx+21,yy+11,v,tw-21,13,500,p['accent'],lh=19);self.endlink(ok)
+                        if inline:bx+=tw+8
+                        else:yy+=44
+                    if inline:yy+=44
+                elif c['moderator']:self.text(xx,yy+4,'No contact details published',inner,12,400,p['muted'],lh=18);yy+=27
+                yy+=8;self.rule(xx,yy,inner);yy+=8
+                ok=self.beginlink('View '+c['name']+' readiness',cid(k,'readiness-detail'));self.rect(xx,yy,inner,44,'transparent');self.text(xx,yy+2,'Readiness',sz=13,weight=500,color=p['heading']);self.text(xx+inner,yy+2,str(c['score'])+'%' if c['score'] is not None else 'Not assessed',sz=13,weight=500,color=p['heading'] if c['score'] is not None else p['muted'],align='end')
+                if c['score'] is not None:self.rect(xx,yy+27,inner,5,p['selected'],'none',3);self.rect(xx,yy+27,inner*c['score']/100,5,p['icon'],'none',3)
+                self.endlink(ok);y+=h+12
+            return y+4
+        # Column layout: course, responsible teacher/lecturer, independently optional contacts, readiness, opening action.
+        cols=[.25,.205,.245,.145,.155];offsets=[0]
+        for f in cols[:-1]:offsets.append(offsets[-1]+w*f)
+        widths=[w*f for f in cols];hh=44;rh=116
+        self.rect(x,y,w,hh+rh*len(keys),p['panel'],p['border'],12)
+        for i,label in enumerate(['Course','Course moderator','Published work contact','Readiness','']):self.text(x+offsets[i]+16,y+12,label,widths[i]-30,13,500,p['muted'],lh=19)
+        self.rule(x,y+hh,w)
+        for i,k in enumerate(keys):
+            c=COURSES[k];yy=y+hh+i*rh;xx=x+16
+            ok=self.beginlink(c['name'],cid(k,'course'));self.icon(xx,yy+18,'book',19,p['icon']);self.text(xx+28,yy+15,c['name'],widths[0]-54,15,500,p['heading'],lh=21);self.text(xx+28,yy+60,c['code']+' · '+c['level'],widths[0]-54,12,400,p['muted'],lh=18);self.endlink(ok)
+            xx=x+offsets[1]+16
+            ok=self.beginlink(c['moderator'] or 'No moderator assigned',cid(k,'moderator') if c['moderator'] else None)
+            self.text(xx,yy+16,c['moderator'] or 'No moderator assigned',widths[1]-32,14,500,p['accent'] if c['moderator'] else p['heading'],lh=20)
+            self.text(xx,yy+58,c['role'] or 'Self-directed',widths[1]-32,13,400,p['muted'],lh=19);self.endlink(ok)
+            xx=x+offsets[2]+16;cy=yy+13
+            for m,ic in [('email','mail'),('phone','phone')]:
+                if c[m]:
+                    ok=self.beginlink(('Email ' if m=='email' else 'Call ')+(c['moderator'] or ''),cid(k,'contact-'+m));self.icon(xx,cy+3,ic,17,p['accent']);h=self.text(xx+23,cy,c[m],widths[2]-54,13,500,p['accent'],lh=19);self.endlink(ok);cy+=max(35,h+8)
+            if not c['email'] and not c['phone']:self.text(xx,yy+16,'Not published' if c['moderator'] else 'Not applicable',widths[2]-32,13,400,p['muted'],lh=19)
+            xx=x+offsets[3]+16;bw=widths[3]-32;ok=self.beginlink('View '+c['name']+' readiness',cid(k,'readiness-detail'));self.text(xx,yy+15,str(c['score'])+'%' if c['score'] is not None else 'Not assessed',bw,15,500,p['heading'],lh=20)
+            if c['score'] is not None:self.rect(xx,yy+46,bw,6,p['selected'],'none',3);self.rect(xx,yy+46,bw*c['score']/100,6,p['icon'],'none',3)
+            self.endlink(ok)
+            a=button('Open course',cid(k,'course'),'secondary');bw,bh=self.button_dims(a,widths[4]-28);self.button(x+w-14-bw,yy+33,bw,bh,a)
+            if i<len(keys)-1:self.rule(x,yy+rh,w)
+        return y+hh+rh*len(keys)+16
+    def course_searchbar(self,y):
+        p=self.p;x=self.x;w=self.cw;scope=self.s.scope
+        a=button('Find courses',route_target(self.s,'find-courses'),'secondary','search');bw,bh=self.button_dims(a,min(168,w))
+        inline=w>=650;fw=min(540,w-bw-12) if inline else w
+        self.rect(x,y,fw,44,p['raised'],p['essential'],8);self.text(x+13,y+11,'Search by name or course code',fw-66,14,400,p['muted'],lh=20)
+        ok=self.beginlink('Search courses',groupid('course-search',scope));self.rect(x+fw-44,y,44,44,'transparent');self.icon(x+fw-32,y+12,'search',20,p['heading']);self.endlink(ok)
+        self.button(x+w-bw if inline else x,y if inline else y+52,bw,bh,a)
+        return y+max(44,bh)+16 if inline else y+52+bh+16
+    def sidebar(self,H):
+        p=self.p;s=self.s;self.rect(0,48,264,H-48,p['side']);self.logo(22,77,.68);self.text(24,130,'Business AOS' if s.role=='institution' else 'Personal AOS',sz=12,color=p['muted']);self.rect(16,172,232,42,p['action'],'none',9);self.icon(29,183,'plus',20,p['action_text']);self.text(59,182,'New conversation',sz=14,weight=500,color=p['action_text']);
+        for j,(name,ic) in enumerate([('Search conversations','search'),('Discover','grid'),('Projects','folder')]):
+            yy=228+j*48
+            if j==1:self.rect(16,yy-3,232,42,p['selected'],'none',9)
+            self.icon(29,yy+8,ic,20,p['accent'] if j==1 else p['muted']);self.text(59,yy+9,name,sz=13 if j==0 else 14,weight=500 if j==1 else 400,color=p['heading'] if j==1 else p['body'])
+        self.text(24,390,'Recent conversations',sz=12,weight=500,color=p['muted']);self.text(24,423,'Today',sz=11,color=p['muted'])
+        names=['Course material review','Topic readiness','Course planning'] if s.role=='institution' else (['Loops revision','Programming practice','Economics study plan'] if s.scope=='university' else ['Cell division revision','Probability practice','English essay planning'] if s.scope=='school' else ['Statistics revision','Sampling practice'])
+        for i,name in enumerate(names):self.text(24,446+i*38,name,216,13,400,p['body'])
+        yy=H-82;self.rule(16,yy,232);self.rect(20,yy+19,36,36,p['selected'],'none',18);self.text(38,yy+29,'ST' if s.role=='institution' else 'AM',sz=11,weight=500,color=p['heading'],align='middle');self.text(66,yy+17,'Institution staff' if s.role=='institution' else 'Alex M.',170,14,500,p['heading']);self.text(66,yy+38,'Business account' if s.role=='institution' else 'Personal account',170,11,400,p['muted']);self.icon(220,yy+26,'down',16,p['muted'])
+    def topchrome(self,H):
+        p=self.p;W=self.W;s=self.s;self.rect(0,0,W,H,p['canvas']);
+        if self.wide:self.sidebar(H)
+        if self.os=='mac':
+            self.rect(0,0,W,48,p['chrome']);self.rule(0,48,W)
+            for x,col in [(23,'#FF605C'),(43,'#FFBD44'),(63,'#00CA4E')]:self.emit(f'<circle cx="{x}" cy="24" r="6" fill="{col}"/>')
+            self.text(W/2,15,'Sigmar AOS',sz=13,weight=500,color=p['muted'],align='middle')
+        elif self.os=='web':
+            # Browser chrome belongs to the device, not the application; this is a web viewport.
+            self.rect(0,0,W,48,p['chrome']);self.rule(0,48,W)
+            if self.wide:self.text(W-24,14,'Sigmar AOS',sz=13,weight=500,color=p['muted'],align='end')
+            else:self.logo(69,10,.48)
+        else:
+            self.rect(0,0,W,32,p['chrome']);self.text(24,7,'9:41',sz=12,weight=500,color=p['heading']);self.emit(f'<g fill="{p["heading"]}"><rect x="{W-75}" y="13" width="3" height="7" rx="1"/><rect x="{W-70}" y="10" width="3" height="10" rx="1"/><rect x="{W-65}" y="7" width="3" height="13" rx="1"/><rect x="{W-41}" y="10" width="18" height="10" rx="2"/><rect x="{W-21}" y="13" width="2" height="4" rx="1"/></g>')
+            self.rect(0,32,W,56,p['chrome']);self.rule(0,88,W);self.logo(70,46,.54)
+        # All compact non-focus views have the same scrollable AOS drawer. No bottom app navigation.
+        if not self.wide and not s.focus:
+            yy=38 if self.os in ('ios','android') else 2;target='inst-'+s.scope+'-nav-drawer' if s.role=='institution' else groupid('nav-drawer',s.scope)
+            ok=self.beginlink('Open AOS navigation',target);self.rect(12,yy,44,44,p['chrome'],'none',8);self.icon(24,yy+12,'menu',20,p['heading']);self.endlink(ok)
+            if self.os=='mac':pass
+        if not self.wide and s.focus and self.os in ('ios','android'):
+            # Focused steps use a dedicated title and explicit back/leave controls in their content.
+            pass
+    def composer(self,y):
+        s=self.s; p=self.p;target=s.composer;k=target.split('-')[0];w=self.cw;x=self.x;h=116 if self.W>=620 else 132
+        self.rect(x,y,w,h,p['raised'],p['essential'],16)
+        self.text(x+16,y+12,'My.Learning · Tutor',w-32,12,500,p['muted'],lh=18)
+        message='What would you like to study?' if s.id.startswith('overview') else 'Explain your working or ask a question…'
+        self.text(x+16,y+40,message,w-(185 if self.W>=620 else 32),15,400,p['muted'],lh=21)
+        bx=x+w-52;by=y+h-54
+        for a,ic,fg,fill in [('Talk to Sigmar','mic',p['voice_text'],p['voice']),('Send message','send',p['heading'],p['raised']),('Add attachment','attach',p['heading'],p['raised'])]:
+            dst=cid(k,'tutor-voice') if ic=='mic' else cid(k,'tutor-sent') if ic=='send' else cid(k,'tutor-attach');ok=self.beginlink(a,dst);self.rect(bx,by,44,44,fill,p['essential'] if ic!='mic' else 'none',10);self.icon(bx+11,by+11,ic,22,fg);self.endlink(ok);bx-=52
+        return y+h+14
+    def draw(self):
+        p=self.p;s=self.s;W=self.W;x=self.x;w=self.cw
+        y=78 if self.os in ('mac','web') else 110
+        crumb='Discover  /  My Personas  /  My.Learning' if s.role=='student' else 'Institution workspace  /  Tutor' if s.role=='institution' else 'Sigmar AOS  /  Guardian approval'
+        if s.back:
+            a=button('Back',s.back,'link','back');bw,bh=self.button_dims(a,w);self.button(x,y-4,bw,bh,a);y+=48
+        else:y+=self.text(x,y,crumb,w,12,400,p['muted'],lh=18)+14
+        if s.actions and (self.W>=900 or (len(s.actions)==1 and measure(s.title,24,500)+self.button_dims(s.actions[0],w)[0]+16<=w)):
+            aw=sum(self.button_dims(a,w)[0] for a in s.actions)+8*(len(s.actions)-1);ah=self.actions(x+w-aw,y,aw,s.actions)
+        else:aw=0;ah=0
+        th=self.text(x,y,s.title,w-aw-12 if aw else w,26 if not self.compact else 24,500,p['heading'],lh=34 if not self.compact else 31);y+=max(th,ah)+8
+        y+=self.text(x,y,s.desc,w,15,400,p['body'],lh=22)+15
+        if s.actions and not aw:y+=self.actions(x,y,w,s.actions)+12
+        if not s.focus and s.role!='guardian':
+            tabs=[('Courses','inst-'+s.scope+'-courses'),('Review queue','inst-'+s.scope+'-queue'),('Readiness','inst-'+s.scope+'-readiness')] if s.role=='institution' else [(name,groupid(base,s.scope)) for name,base in TAB_ITEMS]
+            if w>=730:
+                xx=x
+                for name,tgt in tabs:
+                    bw=max(85,math.ceil(measure(name,14,500))+30);ok=self.beginlink(name,tgt);self.rect(xx,y,bw,44,'none','none',5);self.text(xx+12,y+10,name,sz=14,weight=500 if name==s.tab else 400,color=p['accent'] if name==s.tab else p['body']);
+                    if name==s.tab:self.rect(xx+8,y+41,bw-16,2,p['accent'],'none',1)
+                    self.endlink(ok);xx+=bw
+                self.rule(x,y+44,w);y+=62
+            else:
+                dst='inst-'+s.scope+'-section-menu' if s.role=='institution' else groupid('section-menu',s.scope);ok=self.beginlink('Open Tutor sections',dst);self.rect(x,y,w,46,p['raised'],p['essential'],9);self.text(x+13,y+12,s.tab,sz=14,weight=500,color=p['heading']);self.text(x+w-43,y+13,'Sections',sz=12,color=p['muted'],align='end');self.icon(x+w-30,y+14,'down',18,p['muted']);self.endlink(ok);y+=62
+        for sec in s.sections:
+            if sec['type']=='row':y=self.draw_row(sec,y)
+            elif sec['type']=='heading':y=self.draw_heading(sec,y)
+            elif sec['type']=='course-list':y=self.course_list(sec['keys'],y)
+            elif sec['type']=='course-searchbar':y=self.course_searchbar(y)
+            else:raise ValueError(sec)
+        if s.composer:y=self.composer(y+4)
+        # Use scroll captures when content exceeds the representative viewport; don't shrink mobile text or crop controls.
+        H=max(self.H,int(math.ceil(y+40)));self.active=self.chrome;self.topchrome(H);self.active=self.content
+        self.text(x,H-26,'Illustrative data · design review',w,11,400,p['muted'],lh=16)
+        if self.W>=900:self.text(W-24,H-26,f'{self.platform} · {self.theme}',sz=11,color=p['muted'],align='end')
+        if self.os in ('ios','android') and H==self.H:self.rect(W/2-48,H-8,96,4,p['heading'],'none',2)
+        # Existing global navigation is not part of the new Tutor surface. Label it in the route index instead of making fake destinations.
+        return f'<svg xmlns="{NS}" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{esc(s.title)}"><title>{esc(s.title)}</title><desc>{esc(s.desc)}. Illustrative static UX mockup; SVG links navigate review states only.</desc><defs><style>'+FONT_CSS+'</style></defs><g font-family="Satoshi, sans-serif">'+''.join(self.chrome)+''.join(self.content)+'</g></svg>'
+
+# Representative visual index

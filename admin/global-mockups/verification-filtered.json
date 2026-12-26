@@ -1,14 +1,14 @@
 {
-  "screens": 49,
-  "totalSVGs": 686,
+  "screens": 1102,
+  "totalSVGs": 15428,
   "platformCounts": {
-    "macos": 98,
-    "web": 98,
-    "web-phone": 98,
-    "ios": 98,
-    "ipad": 98,
-    "android": 98,
-    "android-tablet": 98
+    "macos": 2204,
+    "web": 2204,
+    "web-phone": 2204,
+    "ios": 2204,
+    "ipad": 2204,
+    "android": 2204,
+    "android-tablet": 2204
   },
   "errors": [],
   "warnings": [],

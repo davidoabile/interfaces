@@ -1,0 +1,76 @@
+{
+  "screens": 362,
+  "types": {
+    "calendar": 137,
+    "today": 4,
+    "tasks": 4,
+    "series-list": 3,
+    "history": 10,
+    "series-detail": 4,
+    "changes": 1,
+    "record": 10,
+    "picker": 9,
+    "planning": 4,
+    "state": 33,
+    "task-detail": 21,
+    "task-editor": 16,
+    "operation": 35,
+    "event-detail": 14,
+    "event-editor": 8,
+    "guests": 1,
+    "response": 4,
+    "schedule-editor": 21,
+    "draft-picker": 12,
+    "export": 6,
+    "card-states": 1,
+    "question": 1,
+    "settings": 2,
+    "menu": 1
+  },
+  "personalFamilies": {
+    "M1": [
+      "personal-cards",
+      "personal-tasks",
+      "personal-today",
+      "personal-calendar-eligible"
+    ],
+    "M2": [
+      "personal-detail",
+      "personal-declined",
+      "personal-created",
+      "personal-stopped"
+    ],
+    "M3": [
+      "personal-saved-question",
+      "personal-not-now"
+    ],
+    "M4": [
+      "personal-repeat-weekly",
+      "personal-repeat-rent",
+      "personal-repeat-invoices",
+      "personal-repeat-invalid",
+      "personal-repeat-empty",
+      "personal-repeat-saving"
+    ],
+    "M5": [
+      "personal-edit-repeat",
+      "personal-stop",
+      "personal-stopped",
+      "personal-restart"
+    ],
+    "M6": [
+      "personal-due",
+      "personal-completed",
+      "personal-my-tasks-active"
+    ],
+    "M7": [
+      "personal-settings-on",
+      "personal-settings-off"
+    ]
+  },
+  "auditBoundaries": [
+    "Static design fixtures, not backend implementation",
+    "Automated SVG rendering, bounds, typography, route and domain checks",
+    "No single-screen preview or new approval pause"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "approval": "First Task Details sample approved; current linked suite in ../recurring-tasks",
+  "brief": "M2 \u00b7 Can repeat panel",
+  "routes": [
+    {
+      "label": "New conversation",
+      "route": "app-aos-01",
+      "href": "../global-mockups/macos/aos-01.svg"
+    },
+    {
+      "label": "Search conversations",
+      "route": "app-search",
+      "href": "../global-mockups/macos/search.svg"
+    },
+    {
+      "label": "Discover",
+      "route": "app-discover",
+      "href": "../global-mockups/macos/discover.svg"
+    },
+    {
+      "label": "Projects",
+      "route": "app-projects",
+      "href": "../global-mockups/macos/projects.svg"
+    },
+    {
+      "label": "Back to My Tasks",
+      "route": "recurring-my-tasks",
+      "href": null
+    },
+    {
+      "label": "Edit task",
+      "route": "recurring-task-edit",
+      "href": null
+    },
+    {
+      "label": "More task options",
+      "route": "recurring-task-options",
+      "href": null
+    },
+    {
+      "label": "Review how this task could repeat",
+      "route": "recurring-task-suggestion",
+      "href": null
+    },
+    {
+      "label": "Overview",
+      "route": "recurring-task-overview",
+      "href": null
+    },
+    {
+      "label": "Subtasks",
+      "route": "recurring-task-subtasks",
+      "href": null
+    },
+    {
+      "label": "Files",
+      "route": "recurring-task-files",
+      "href": null
+    },
+    {
+      "label": "Activity",
+      "route": "recurring-task-activity",
+      "href": null
+    },
+    {
+      "label": "Make recurring",
+      "route": "recurring-create-weekly",
+      "href": null
+    },
+    {
+      "label": "Delegate",
+      "route": "recurring-task-delegate",
+      "href": null
+    },
+    {
+      "label": "Update status",
+      "route": "recurring-task-status",
+      "href": null
+    }
+  ]
+}
